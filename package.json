@@ -12,6 +12,8 @@
     "astro": "astro"
   },
   "dependencies": {
+    "@fontsource/open-sans": "^5.1.0",
+    "@fontsource/rajdhani": "^5.1.0",
     "astro": "^7.4.2"
   }
 }

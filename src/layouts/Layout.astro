@@ -1,23 +1,65 @@
+---
+import '@fontsource/rajdhani/600.css';
+import '@fontsource/rajdhani/700.css';
+import '@fontsource/open-sans/400.css';
+import '@fontsource/open-sans/600.css';
+import '@fontsource/open-sans/400-italic.css';
+import '../styles/global.css';
+import { getImage } from 'astro:assets';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import BackToTop from '../components/BackToTop.astro';
+import molecules from '../assets/bg/molecules-white.png';
+
+interface Props {
+	/** Document <title>; falls back to "<heading> | Vascarta". */
+	title?: string;
+	description?: string;
+	/** Heading for the navy title band. Omit to render without one (e.g. the home page hero). */
+	heading?: string;
+	/** Optional parent crumb between Home and the current page. */
+	parent?: { label: string; href: string };
+	noindex?: boolean;
+}
+
+const { title, description, heading, parent, noindex = false } = Astro.props;
+const docTitle = title?.trim() || (heading ? `${heading} | Vascarta` : 'Vascarta');
+const bandBg = await getImage({ src: molecules, format: 'webp', width: 1600 });
+---
+
 <!doctype html>
-<html lang="en">
+<html lang="en" id="top">
 	<head>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="icon" type="image/png" href="/favicon.png" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
+		<title>{docTitle}</title>
+		{description && <meta name="description" content={description} />}
+		{noindex && <meta name="robots" content="noindex" />}
 	</head>
 	<body>
-		<slot />
+		<a class="skip-link" href="#main">Skip to content</a>
+		<Header />
+		<main id="main">
+			{
+				heading && (
+					<header class="page-title" style={`--band-bg: url(${bandBg.src})`}>
+						<div class="container">
+							<nav aria-label="Breadcrumb" class="breadcrumb">
+								<a href="/">Home</a>
+								{parent && <a href={parent.href}>{parent.label}</a>}
+								<span aria-current="page">{heading}</span>
+							</nav>
+							<h1>{heading}</h1>
+							<slot name="subtitle" />
+						</div>
+					</header>
+				)
+			}
+			<slot />
+		</main>
+		<Footer />
+		<BackToTop />
 	</body>
 </html>
-
-<style>
-	html,
-	body {
-		margin: 0;
-		width: 100%;
-		height: 100%;
-	}
-</style>

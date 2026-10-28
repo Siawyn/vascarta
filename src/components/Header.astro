@@ -1,0 +1,63 @@
+---
+import { Image } from 'astro:assets';
+import logo from '../assets/brand/logo.png';
+import { primaryNav, contactLink } from '../data/navigation';
+
+const path = Astro.url.pathname;
+const pathOf = (href: string) => href.split('#')[0];
+const isCurrent = (item: { href: string; children?: { href: string }[] }) =>
+	[item.href, ...(item.children ?? []).map((c) => c.href)].some((href) => pathOf(href) === path);
+---
+
+<header class="site-header">
+	<div class="container site-header__inner">
+		<a href="/" class="site-header__logo" aria-label="Vascarta home">
+			<Image src={logo} alt="Vascarta" height={44} densities={[1, 2]} loading="eager" />
+		</a>
+
+		<details class="site-nav">
+			<summary>
+				<span class="site-nav__toggle-icon" aria-hidden="true"></span>
+				Menu
+			</summary>
+			<nav aria-label="Main">
+				<ul class="site-nav__list">
+					{
+						primaryNav.map((item) => (
+							<li class:list={['site-nav__item', { 'has-children': item.children }]}>
+								<a href={item.href} class:list={{ 'is-current': isCurrent(item) }}>
+									{item.label}
+								</a>
+								{item.children && (
+									<ul class="site-nav__sub">
+										{item.children.map((child) => (
+											<li>
+												<a href={child.href} aria-current={child.href === path ? 'page' : undefined}>
+													{child.label}
+												</a>
+											</li>
+										))}
+									</ul>
+								)}
+							</li>
+						))
+					}
+					<li class="site-nav__item site-nav__cta">
+						<a href={contactLink.href} class="button" aria-current={contactLink.href === path ? 'page' : undefined}>
+							{contactLink.label}
+						</a>
+					</li>
+				</ul>
+			</nav>
+		</details>
+	</div>
+</header>
+
+<script>
+	// Desktop shows the nav inline, so keep the <details> open above the breakpoint.
+	const nav = document.querySelector<HTMLDetailsElement>('.site-nav');
+	const mq = window.matchMedia('(min-width: 960px)');
+	const sync = () => nav && (nav.open = mq.matches);
+	sync();
+	mq.addEventListener('change', sync);
+</script>

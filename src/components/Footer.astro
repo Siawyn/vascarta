@@ -1,0 +1,51 @@
+---
+import { Image } from 'astro:assets';
+import logo from '../assets/brand/logo-footer.png';
+import nominee from '../assets/brand/prix-galien-nominee-2026.png';
+import { footerNav, contact } from '../data/navigation';
+
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+	<div class="container site-footer__grid">
+		<div class="site-footer__brand">
+			<Image src={logo} alt="Vascarta" width={110} densities={[1, 2]} />
+			<p>Moving Medicine Forward, Smartly</p>
+			<Image
+				src={nominee}
+				alt="Best Startup Prix Galien USA — Nominee 2026, Vascarta Inc."
+				width={110}
+				densities={[1, 2]}
+				class="site-footer__badge"
+			/>
+		</div>
+
+		{
+			footerNav.map((group) => (
+				<nav aria-label={group.heading}>
+					<h2>{group.heading}</h2>
+					<ul>
+						{group.items.map((item) => (
+							<li>
+								<a href={item.href}>{item.label}</a>
+							</li>
+						))}
+					</ul>
+				</nav>
+			))
+		}
+
+		<div>
+			<h2>Get in Touch</h2>
+			<ul>
+				<li><a href={`tel:+1${contact.phone.replace(/-/g, '')}`}>{contact.phone}</a></li>
+				<li><a href={`mailto:${contact.email}`}>{contact.email}</a></li>
+			</ul>
+		</div>
+	</div>
+
+	<div class="site-footer__legal">
+		<div class="container">© {year} Vascarta Inc. All rights reserved.</div>
+	</div>
+</footer>

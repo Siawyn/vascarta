@@ -1,11 +1,103 @@
 ---
-import Welcome from '../components/Welcome.astro';
+import { getEntry } from 'astro:content';
+import { getImage } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
+import heroImage from '../assets/bg/hero-blood-cells.png';
+import moleculesDark from '../assets/bg/molecules-dark.png';
+import moleculesWhite from '../assets/bg/molecules-white.png';
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+const entry = await getEntry('pages', 'home');
+if (!entry?.data.home) throw new Error('src/content/pages/home.md is missing its `home` frontmatter');
+const { hero, intro, assets, news, cta } = entry.data.home;
+
+const [heroBg, introBg, ctaBg] = await Promise.all([
+	getImage({ src: heroImage, format: 'webp' }),
+	getImage({ src: moleculesDark, format: 'webp', width: 1600 }),
+	getImage({ src: moleculesWhite, format: 'webp', width: 1600 }),
+]);
 ---
 
-<Layout>
-	<Welcome />
+<Layout title={entry.data.seoTitle} description={entry.data.seoDescription}>
+	<section class="hero" style={`--hero-bg: url(${heroBg.src})`}>
+		<div class="container hero__inner">
+			<h1>{hero.heading}</h1>
+			<p class="hero__text">{hero.text}</p>
+			<div class="hero__actions">
+				{
+					hero.actions.map((action, i) => (
+						<a href={action.href} class:list={['button', { 'button--ghost': i > 0 }]}>
+							{action.label}
+						</a>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<section class="section section--molecules" style={`--section-bg: url(${introBg.src})`}>
+		<div class="container">
+			<div class="section__intro">
+				<p class="eyebrow">{intro.eyebrow}</p>
+				<h2>{intro.heading}</h2>
+				<p>{intro.text}</p>
+			</div>
+
+			<ul class="cards cards--assets">
+				{
+					assets.map((asset, i) => (
+						<li class="card">
+							<span class="card__number" aria-hidden="true">
+								{String(i + 1).padStart(2, '0')}
+							</span>
+							<h3>{asset.title}</h3>
+							<p>{asset.text}</p>
+							{asset.link && (
+								<a href={asset.link.href} class="card__link">
+									{asset.link.label} <span aria-hidden="true">→</span>
+								</a>
+							)}
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="section section--tinted">
+		<div class="container">
+			<div class="section__header">
+				<div>
+					<p class="eyebrow">Media</p>
+					<h2>Latest News</h2>
+				</div>
+				<a href="/news/" class="card__link">All news &amp; publications <span aria-hidden="true">→</span></a>
+			</div>
+			<ul class="cards cards--news">
+				{
+					news.map((item) => (
+						<li class="card card--news">
+							<p class="card__meta">
+								{item.type} · {item.year}
+							</p>
+							<h3>
+								<a href={item.href} rel="noopener" target="_blank">
+									{item.title}
+								</a>
+							</h3>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	<section class="cta-band" style={`--band-bg: url(${ctaBg.src})`}>
+		<div class="container cta-band__inner">
+			<div>
+				<h2>{cta.heading}</h2>
+				<p>{cta.text}</p>
+			</div>
+			<a href={cta.action.href} class="button">{cta.action.label}</a>
+		</div>
+	</section>
 </Layout>

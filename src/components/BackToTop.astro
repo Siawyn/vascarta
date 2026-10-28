@@ -1,0 +1,15 @@
+<a href="#top" class="back-to-top" aria-label="Back to top" hidden>
+	<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+		<path d="M12 5l-7 7 1.4 1.4L11 8.8V20h2V8.8l4.6 4.6L19 12z" fill="currentColor"></path>
+	</svg>
+</a>
+
+<script>
+	// Show the button once the visitor has scrolled past the first screen.
+	const button = document.querySelector<HTMLAnchorElement>('.back-to-top');
+	if (button) {
+		const update = () => (button.hidden = window.scrollY < window.innerHeight);
+		window.addEventListener('scroll', update, { passive: true });
+		update();
+	}
+</script>

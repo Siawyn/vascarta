@@ -1,0 +1,6 @@
+# Pages renamed during the WordPress migration (keep in sync with astro.config.mjs)
+/research/ /clinical-research/ 301
+/research /clinical-research/ 301
+/media/ /news/ 301
+/media /news/ 301
+/media-2/ / 301

@@ -1,0 +1,3 @@
+# Keep the workers.dev preview out of search results (the live domain is unaffected).
+https://vascarta.rich-866.workers.dev/*
+  X-Robots-Tag: noindex
