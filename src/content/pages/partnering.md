@@ -8,6 +8,19 @@ date: "2025-01-13 07:07:53"
 modified: "2026-03-23 09:49:00"
 seoTitle: "Partner With Us to Advance Health Technologies | Vascarta "
 seoDescription: "Partner with Vascarta to advance drug delivery, diagnostics, and therapeutic innovation. Let’s build strategic collaborations that shape tomorrow’s care.\n"
+toc:
+  - { label: "Market Research", href: "#market-research-for-selected-indications" }
+  - { label: "Sickle Cell Disease", href: "#sickle-cell-disease-overview" }
+  - { label: "Osteoarthritis", href: "#osteoarthritis-overview" }
+  - { label: "Oncology", href: "#glioblastoma-and-pancreatic-cancer-financial-opportunity-overview" }
+  - { label: "Partner With Us", href: "#partner-with-us" }
+cta:
+  id: "partner-with-us"
+  heading: "Partner With Us"
+  text: "We invite prospective partners to contact Vascarta Chairman, CEO & President, Dr. Richard Prince."
+  actions:
+    - { label: "Email Dr. Prince", href: "mailto:rprince@vascarta.com" }
+    - { label: "Contact Us", href: "/contact-us/" }
 ---
 
 Vascarta seeks strategic partners to help develop and commercialize its unique technologies. We are dedicated to bringing to market New Molecular Entities (NMEs) that treat pain and inflammation. We have three foundational assets:
@@ -161,8 +174,3 @@ There is a substantial unmet need given the relative 5-year survivability of Gli
 
 Conservative annual net sales projections for the Vascarta anti-cancer linking technology are $300 million for Glioblastoma and over $400 million for Pancreatic Cancer.
 
-## We invite prospective partners to contact:
-
--   -   Vascarta Chairman, CEO & President, Dr. Richard Prince, [rprince@vascarta.com](mailto:rprince@vascarta.com)
-
-[Contact Us](/contact-us/)

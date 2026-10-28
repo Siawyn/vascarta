@@ -1,0 +1,32 @@
+---
+import { getImage } from 'astro:assets';
+import molecule from '../assets/bg/molecule-navy.png';
+
+interface Props {
+	id?: string;
+	heading: string;
+	text: string;
+	actions: { label: string; href: string }[];
+}
+
+const { id, heading, text, actions } = Astro.props;
+const art = await getImage({ src: molecule, format: 'webp', width: 880 });
+---
+
+<section class="cta-band" id={id} style={`--cta-art: url(${art.src})`}>
+	<div class="container cta-band__inner">
+		<div>
+			<h2>{heading}</h2>
+			<p>{text}</p>
+		</div>
+		<div class="cta-band__actions">
+			{
+				actions.map((action, i) => (
+					<a href={action.href} class:list={['button', 'button--navy', { 'button--ghost': i > 0 }]}>
+						{action.label}
+					</a>
+				))
+			}
+		</div>
+	</div>
+</section>

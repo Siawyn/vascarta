@@ -2,18 +2,17 @@
 import { getEntry } from 'astro:content';
 import { getImage } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
+import CtaBand from '../components/CtaBand.astro';
 import heroImage from '../assets/bg/hero-blood-cells.png';
 import moleculesDark from '../assets/bg/molecules-dark.png';
-import moleculesWhite from '../assets/bg/molecules-white.png';
 
 const entry = await getEntry('pages', 'home');
 if (!entry?.data.home) throw new Error('src/content/pages/home.md is missing its `home` frontmatter');
 const { hero, intro, assets, news, cta } = entry.data.home;
 
-const [heroBg, introBg, ctaBg] = await Promise.all([
+const [heroBg, introBg] = await Promise.all([
 	getImage({ src: heroImage, format: 'webp' }),
 	getImage({ src: moleculesDark, format: 'webp', width: 1600 }),
-	getImage({ src: moleculesWhite, format: 'webp', width: 1600 }),
 ]);
 ---
 
@@ -91,13 +90,5 @@ const [heroBg, introBg, ctaBg] = await Promise.all([
 		</div>
 	</section>
 
-	<section class="cta-band" style={`--band-bg: url(${ctaBg.src})`}>
-		<div class="container cta-band__inner">
-			<div>
-				<h2>{cta.heading}</h2>
-				<p>{cta.text}</p>
-			</div>
-			<a href={cta.action.href} class="button">{cta.action.label}</a>
-		</div>
-	</section>
+	<CtaBand {...cta} />
 </Layout>

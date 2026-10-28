@@ -11,5 +11,6 @@ export default defineConfig({
 		'/research/': '/clinical-research/',
 		'/media/': '/news/',
 		'/media-2/': '/',
+		'/blog/': '/clinical-trial-phases/',
 	},
 });

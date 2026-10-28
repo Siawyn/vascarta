@@ -9,7 +9,8 @@ import { getImage } from 'astro:assets';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import BackToTop from '../components/BackToTop.astro';
-import molecules from '../assets/bg/molecules-white.png';
+import { sectionFor } from '../data/navigation';
+import molecule from '../assets/bg/molecule-white.png';
 
 interface Props {
 	/** Document <title>; falls back to "<heading> | Vascarta". */
@@ -17,14 +18,19 @@ interface Props {
 	description?: string;
 	/** Heading for the navy title band. Omit to render without one (e.g. the home page hero). */
 	heading?: string;
-	/** Optional parent crumb between Home and the current page. */
-	parent?: { label: string; href: string };
 	noindex?: boolean;
 }
 
-const { title, description, heading, parent, noindex = false } = Astro.props;
+const { title, description, heading, noindex = false } = Astro.props;
 const docTitle = title?.trim() || (heading ? `${heading} | Vascarta` : 'Vascarta');
-const bandBg = await getImage({ src: molecules, format: 'webp', width: 1600 });
+const bandArt = await getImage({ src: molecule, format: 'webp', width: 880 });
+
+// The menu section labels the title band (skipped when it would repeat the
+// title), and each section places the molecule differently so visitors can
+// tell they've moved to another part of the site.
+const section = sectionFor(Astro.url.pathname);
+const label = section && !heading?.toLowerCase().startsWith(section.toLowerCase()) ? section : undefined;
+const artVariant = { About: 'a', Science: 'b', Partnering: 'c', News: 'd', Company: 'd' }[section ?? ''] ?? 'a';
 ---
 
 <!doctype html>
@@ -44,15 +50,10 @@ const bandBg = await getImage({ src: molecules, format: 'webp', width: 1600 });
 		<main id="main">
 			{
 				heading && (
-					<header class="page-title" style={`--band-bg: url(${bandBg.src})`}>
+					<header class="page-title" data-art={artVariant} style={`--band-art: url(${bandArt.src})`}>
 						<div class="container">
-							<nav aria-label="Breadcrumb" class="breadcrumb">
-								<a href="/">Home</a>
-								{parent && <a href={parent.href}>{parent.label}</a>}
-								<span aria-current="page">{heading}</span>
-							</nav>
+							{label && <p class="eyebrow eyebrow--light">{label}</p>}
 							<h1>{heading}</h1>
-							<slot name="subtitle" />
 						</div>
 					</header>
 				)

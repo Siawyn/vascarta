@@ -15,7 +15,7 @@ home:
     text: "Vascarta is a clinical-stage pharmaceutical company built on three core assets designed to increase therapeutic effectiveness while improving the patient experience."
     actions:
       - { label: "Explore Our Research", href: "/clinical-research/" }
-      - { label: "Partner With Us", href: "/partnering/" }
+      - { label: "Partner With Us", href: "/partnering/#partner-with-us" }
   intro:
     eyebrow: "What We Do"
     heading: "Innovating treatments for chronic diseases via transdermal loading of drugs into circulating blood cells for targeted anti-inflammatory activity"
@@ -46,5 +46,7 @@ home:
   cta:
     heading: "Partner With Vascarta"
     text: "Vascarta seeks strategic partners to help develop and commercialize its unique technologies. We are dedicated to bringing to market New Molecular Entities (NMEs) that treat pain and inflammation."
-    action: { label: "Partnering Opportunities", href: "/partnering/" }
+    actions:
+      - { label: "Partnering Opportunities", href: "/partnering/" }
+      - { label: "Contact Us", href: "/contact-us/" }
 ---

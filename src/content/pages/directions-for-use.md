@@ -16,11 +16,11 @@ seoDescription: "How to apply Vasceptor® (VAS-101) transdermal curcumin gel wit
 
 ## Revolutionizing Relief with Vascarta
 
-Vascarta's transdermal curcumin gel is a groundbreaking solution designed to address the challenges of oral curcumin. Introduced by John Harve, a trusted pharmacist at Town and Country Compounding Pharmacy, this advanced formulation ensures effective delivery through the skin, bypassing issues like poor absorption and rapid excretion. Tested in clinical trials and preclinical models, it has shown promising results in reducing pain and inflammation, offering both localized and systemic benefits.
+Vascarta's transdermal curcumin gel is a groundbreaking solution designed to address the challenges of oral curcumin. Introduced by John Herr, a trusted pharmacist at Town and Country Compounding Pharmacy, this advanced formulation ensures effective delivery through the skin, bypassing issues like poor absorption and rapid excretion. Tested in clinical trials and preclinical models, it has shown promising results in reducing pain and inflammation, offering both localized and systemic benefits.
 
 This patented gel contains three powerful curcuminoids, each with unique therapeutic properties, and is available exclusively by prescription from licensed U.S. physicians. Its simple application and proven efficacy make it a preferred choice for patients seeking relief from discomfort.
 
-[Vasceptor® Patient Instruction Sheet](https://vascarta.com/wp-content/uploads/2025/01/vasceptor-patient-instruction-sheet_2-2024.pdf)
+[Vasceptor® Patient Instruction Sheet](/docs/vasceptor-patient-instruction-sheet_2-2024.pdf)
 
 <p class="eyebrow">Step by Step</p>
 

@@ -20,19 +20,13 @@ export const primaryNav: NavItem[] = [
 		children: [
 			{ label: 'Clinical Research', href: '/clinical-research/' },
 			{ label: 'Pre-Clinical Research', href: '/pre-clinical-research/' },
+			{ label: 'Clinical Trial Phases', href: '/clinical-trial-phases/' },
 			{ label: 'Patents', href: '/patents/' },
 			{ label: 'FAQs', href: '/faqs/' },
 		],
 	},
 	{ label: 'Partnering', href: '/partnering/' },
-	{
-		label: 'News',
-		href: '/news/',
-		children: [
-			{ label: 'News & Publications', href: '/news/' },
-			{ label: 'Blog', href: '/blog/' },
-		],
-	},
+	{ label: 'News', href: '/news/' },
 ];
 
 /** Shown as a button at the end of the main menu. */
@@ -43,8 +37,9 @@ export const footerNav: { heading: string; items: NavItem[] }[] = [
 		heading: 'Company',
 		items: [
 			{ label: 'About', href: '/about/' },
+			{ label: 'Leadership Team', href: '/about/#leadership-team' },
 			{ label: 'Partnering', href: '/partnering/' },
-			{ label: 'Contact Us', href: '/contact-us/' },
+			{ label: 'News & Publications', href: '/news/' },
 		],
 	},
 	{
@@ -54,15 +49,8 @@ export const footerNav: { heading: string; items: NavItem[] }[] = [
 			{ label: 'Pre-Clinical Research', href: '/pre-clinical-research/' },
 			{ label: 'Patents', href: '/patents/' },
 			{ label: 'FAQs', href: '/faqs/' },
+			// Only linked from here, so it must stay in the footer.
 			{ label: 'Directions for Use', href: '/directions-for-use/' },
-		],
-	},
-	{
-		heading: 'News',
-		items: [
-			{ label: 'News & Publications', href: '/news/' },
-			{ label: 'Blog', href: '/blog/' },
-			{ label: 'Disclaimer', href: '/disclaimer/' },
 		],
 	},
 ];
@@ -70,4 +58,16 @@ export const footerNav: { heading: string; items: NavItem[] }[] = [
 export const contact = {
 	phone: '201-572-2484',
 	email: 'rprince@vascarta.com',
+	linkedin: 'https://www.linkedin.com/company/vascarta-inc',
 };
+
+/**
+ * Menu section a page belongs to, shown as the label above its title.
+ * Footer-only pages (e.g. Directions for Use) fall back to their footer group.
+ */
+export function sectionFor(path: string): string | undefined {
+	const matches = (item: NavItem) => item.href.split('#')[0] === path;
+	const top = primaryNav.find((item) => matches(item) || item.children?.some(matches));
+	if (top) return top.label;
+	return footerNav.find((group) => group.items.some(matches))?.heading;
+}

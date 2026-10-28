@@ -4,7 +4,7 @@
 	--navy-dark: #0f1e3e;
 	--teal: #1ccabd;
 	--teal-dark: #0b8a81;
-	--blue: #00a6e6;
+	--blue: #09a7ef; /* logo blue */
 	--ink: #1d2433;
 	--muted: #5b6475;
 	--line: #dfe4ec;
@@ -132,6 +132,25 @@ img {
 }
 .button--ghost:hover {
 	background: var(--navy);
+	color: #fff;
+}
+.button--navy {
+	background: var(--navy);
+	border-color: var(--navy);
+	color: #fff;
+}
+.button--navy:hover {
+	background: #fff;
+	border-color: #fff;
+	color: var(--navy);
+}
+.button--navy.button--ghost {
+	background: transparent;
+	color: var(--navy);
+}
+.button--navy.button--ghost:hover {
+	background: var(--navy);
+	border-color: var(--navy);
 	color: #fff;
 }
 
@@ -346,47 +365,46 @@ img {
 	opacity: var(--art-opacity);
 }
 
-/* ---------- Page title band (navy with molecule line art) ---------- */
+/* ---------- Page title band ----------
+   One molecule bleeding off an edge, as on the old site. Each menu section
+   (data-art, set in Layout.astro) anchors it to a different corner. */
 .page-title {
-	--art: var(--band-bg);
-	--art-position: right -4rem center;
-	--art-size: auto 150%;
-	--art-opacity: 0.35;
+	--art: var(--band-art);
+	--art-position: right -4rem top -1.5rem;
+	--art-size: auto 120%;
+	--art-opacity: 0.22;
 	background: var(--navy);
 	color: #fff;
-	padding-block: clamp(2.5rem, 6vw, 4.5rem);
+	text-align: center;
+	padding-block: clamp(3rem, 7vw, 5rem);
+}
+.page-title[data-art='b'] {
+	--art-position: left -6rem bottom -2.5rem;
+	--art-size: auto 120%;
+}
+.page-title[data-art='c'] {
+	--art-position: right -5rem bottom -3rem;
+	--art-size: auto 135%;
+}
+.page-title[data-art='d'] {
+	--art-position: left -6rem top -2rem;
+	--art-size: auto 115%;
+}
+/* Phones: the centred title spans the band, so keep the art in the background */
+@media (max-width: 759.98px) {
+	.page-title {
+		--art-opacity: 0.12;
+	}
 }
 .page-title h1 {
-	margin: 0.5rem 0 0;
+	margin: 0 auto;
 	color: #fff;
 	font-size: clamp(2.25rem, 5vw, 3.5rem);
-	max-width: 46rem;
+	max-width: 22em;
 }
-.page-title__meta {
-	margin: 0.75rem 0 0;
-	color: rgb(255 255 255 / 0.8);
-}
-.breadcrumb {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 0.5rem;
-	font-size: 0.9rem;
-	color: rgb(255 255 255 / 0.75);
-}
-.breadcrumb a {
-	color: #fff;
-	text-decoration: none;
-}
-.breadcrumb a:hover {
-	color: var(--teal);
-}
-.breadcrumb > * + *::before {
-	content: '›';
-	margin-right: 0.5rem;
-	color: var(--teal);
-}
-.breadcrumb [aria-current] {
-	color: var(--teal);
+.eyebrow--light {
+	color: rgb(255 255 255 / 0.85);
+	margin-bottom: 0.25rem;
 }
 
 /* ---------- Home hero ---------- */
@@ -534,45 +552,17 @@ img {
 	border-top-color: var(--navy);
 }
 
-.cards--posts {
-	grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
-}
-.card--post {
-	padding: 0;
-	overflow: hidden;
-}
-.card--post img {
-	display: block;
-	width: 100%;
-	aspect-ratio: 16 / 9;
-	object-fit: cover;
-}
-.card--post .card__body {
-	padding: 1.5rem;
-}
-.card--post h2 {
-	font-size: 1.4rem;
-	margin: 0;
-}
-.card--post h2 a {
-	color: var(--navy);
-	text-decoration: none;
-}
-.card--post h2 a::after {
-	content: '';
-	position: absolute;
-	inset: 0;
-}
-
-/* ---------- Call-to-action band ---------- */
+/* ---------- Call-to-action band ----------
+   Logo blue so it reads as separate from the navy footer. Text stays navy:
+   white on this blue is only 2.7:1 contrast. */
 .cta-band {
-	--art: var(--band-bg);
+	--art: var(--cta-art);
 	--art-position: left -6rem center;
-	--art-size: auto 170%;
-	--art-opacity: 0.3;
-	background: var(--navy);
-	color: rgb(255 255 255 / 0.85);
-	padding-block: clamp(3rem, 7vw, 5rem);
+	--art-size: auto 135%;
+	--art-opacity: 0.12;
+	background: var(--blue);
+	color: var(--navy);
+	padding-block: clamp(3rem, 7vw, 4.5rem);
 }
 .cta-band__inner {
 	display: flex;
@@ -582,13 +572,19 @@ img {
 	gap: 2rem;
 }
 .cta-band h2 {
-	color: #fff;
+	color: var(--navy);
 	font-size: clamp(1.75rem, 3.2vw, 2.5rem);
 	margin: 0 0 0.75rem;
 }
 .cta-band p {
 	max-width: 42rem;
 	margin: 0;
+	font-size: 1.05rem;
+}
+.cta-band__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
 }
 
 /* ---------- Content pages ---------- */
@@ -630,17 +626,19 @@ img {
 	border-radius: var(--radius);
 	margin-block: 1.5rem;
 }
-.prose .featured-image {
-	max-width: 100%;
-	margin-top: 0;
-}
 .prose table {
-	display: block;
-	overflow-x: auto;
+	width: 100%;
 	border-collapse: collapse;
 	font-size: 0.92rem;
 	line-height: 1.5;
 	margin-block: 1.5rem;
+}
+/* Narrow screens: let wide tables scroll sideways instead of squashing */
+@media (max-width: 759.98px) {
+	.prose table {
+		display: block;
+		overflow-x: auto;
+	}
 }
 .prose th,
 .prose td {
@@ -675,11 +673,77 @@ img {
 	background: var(--surface);
 }
 
-/* Wide pages: tables need the full container width */
-.prose--news,
+/* Long science and business pages: text, images and tables share one column width */
+.prose--clinical-research,
+.prose--pre-clinical-research,
+.prose--clinical-trial-phases,
 .prose--partnering,
 .prose--patents {
+	max-width: 62rem;
+}
+.prose--clinical-research img,
+.prose--pre-clinical-research img,
+.prose--clinical-trial-phases img,
+.prose--partnering img,
+.prose--patents img {
+	width: 100%;
+	max-width: 100%;
+}
+/* News: the publications table needs the full container width */
+.prose--news {
 	max-width: var(--container);
+}
+
+/* "On this page" jump links */
+.jump-links {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.75rem 1.25rem;
+	margin-bottom: 2.5rem;
+	padding: 1rem 1.25rem;
+	background: var(--surface);
+	border-left: 4px solid var(--teal);
+	border-radius: var(--radius);
+}
+.jump-links__label {
+	font-family: var(--font-display);
+	font-weight: 700;
+	font-size: 0.85rem;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: var(--muted);
+}
+.jump-links ul {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+.prose .jump-links li + li {
+	margin-top: 0;
+}
+.jump-links a {
+	display: inline-block;
+	padding: 0.4rem 1rem;
+	font-family: var(--font-display);
+	font-weight: 700;
+	font-size: 0.95rem;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	text-decoration: none;
+}
+.jump-links a:not(.button) {
+	border: 1px solid var(--line);
+	border-radius: 999px;
+	background: #fff;
+	color: var(--navy);
+}
+.jump-links a:not(.button):hover {
+	border-color: var(--teal);
+	color: var(--teal-dark);
 }
 
 /* About: intro split + people cards */
@@ -886,6 +950,11 @@ img {
 	grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
 	padding-block: 3.5rem;
 }
+@media (min-width: 960px) {
+	.site-footer__grid {
+		grid-template-columns: 1.4fr 1fr 1fr 1fr;
+	}
+}
 .site-footer__brand img {
 	display: block;
 }
@@ -913,10 +982,42 @@ img {
 	display: grid;
 	gap: 0.5rem;
 }
+.site-footer__social {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+}
+.site-footer__social svg {
+	width: 1.1rem;
+	height: 1.1rem;
+	fill: currentColor;
+}
 .site-footer__legal {
 	background: var(--navy-dark);
 	padding-block: 1rem;
 	font-size: 0.85rem;
+}
+.site-footer__legal .container {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: start;
+	gap: 0.5rem 1.5rem;
+}
+.site-footer__legal p {
+	margin: 0;
+}
+.site-footer__legal p + p {
+	margin-top: 0.25rem;
+}
+/* Designer credit: fades up on hover, no other effects */
+.site-footer a.site-footer__credit {
+	opacity: 0.8;
+	transition: opacity 0.2s;
+}
+.site-footer a.site-footer__credit:hover {
+	opacity: 1;
+	color: #fff;
 }
 
 /* ---------- Back to top ---------- */

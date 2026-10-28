@@ -8,6 +8,10 @@ date: "2025-04-08 12:53:18"
 modified: "2026-08-20 06:16:06"
 seoTitle: "Preclinical Research For Drug Development | Vascarta Biotech"
 seoDescription: "Discover expert preclinical research services at Vascarta, supporting drug development with reliable studies, safety testing, and data for clinical trials."
+toc:
+  - { label: "Sickle Cell Disease", href: "#sickle-cell-disease" }
+  - { label: "Osteoarthritis", href: "#osteoarthritis" }
+  - { label: "Chemotherapy Side Effects", href: "#chemotherapy-induced-neurological-side-effects" }
 ---
 
 Vascarta is clinically focused on two (2) conditions with great unmet medical need, **Sickle Cell Disease** and **Osteoarthritis in the elderly intolerant to NSAIDs.** Vascarta and our research collaborators have also conducted and published pre-clinical research showing the therapeutic potential of its versatile Vasporta™ drug delivery platform and anti-cancer linker “STO” technologies (i.e., [glioblastoma; pancreatic cancer](https://www.prnewswire.com/news-releases/vascarta-and-cuny-report-preclinical-breakthrough-in-glioblastoma-treatment-302608991.html?tc=eml_cleartime)). Refer to the Media page for a chronological listing of publications.
@@ -47,7 +51,7 @@ Many of the preclinical studies listed on the Media Page \[[Newsroom, Media High
 
 ## Chemotherapy Induced Neurological Side Effects
 
-VAS-101 lowered Cisplatin-induced production of IL-17 which was shown to be directly implicated in neuro-inflammatory damage to the dorsal root ganglia and hippocampus-key components of the central nervous system linked to pain. [VAS-101 Attenuates CIPN in Breast Cancer](https://vascarta.com/wp-content/uploads/2026/05/VAS-101-Attenuates-CIPN-in-Breast-Cancer.pdf)
+VAS-101 lowered Cisplatin-induced production of IL-17 which was shown to be directly implicated in neuro-inflammatory damage to the dorsal root ganglia and hippocampus-key components of the central nervous system linked to pain. [VAS-101 Attenuates CIPN in Breast Cancer](/docs/VAS-101-Attenuates-CIPN-in-Breast-Cancer.pdf)
 
 -   **VAS-101 limited the development of neurological side effects of Cisplatin treated mice with human breast cancer. Significance.**
 

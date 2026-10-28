@@ -9,6 +9,10 @@ modified: "2026-08-20 05:12:17"
 seoTitle: "Vascarta Research | Drug Development & Advance Therapeutics"
 seoDescription: "Discover Vascarta’s research into innovative drug development, transdermal therapies and therapeutic approaches for complex and serious diseases."
 wpSlug: "research"
+toc:
+  - { label: "Development Status", href: "#vascarta-clinical-development-status-by-health-condition" }
+  - { label: "Osteoarthritis", href: "#osteoarthritis" }
+  - { label: "Sickle Cell Disease", href: "#sickle-cell-disease" }
 ---
 
 Vascarta is currently clinically focused on two conditions with great unmet medical need: Sickle Cell Disease and Osteoarthritis. The following table shows the development stage for Sickle Cell Disease and Osteoarthritis programs.

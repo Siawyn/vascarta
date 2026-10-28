@@ -1,17 +1,16 @@
 ---
 title: "Understanding Clinical Trial Phases: Complete 2026 Guide"
 slug: "clinical-trial-phases"
-type: post
+type: page
 url: "https://vascarta.com/clinical-trial-phases/"
 wpId: 19918
 date: "2026-08-17 23:41:40"
 modified: "2026-08-17 23:41:43"
 seoTitle: "Understanding Clinical Trial Phases: Complete 2026 Guide"
 seoDescription: "Learn how clinical trial phases work, from Phase 1 to Phase 4. Understand safety, dosing, effectiveness, risks, timelines, and what each phase means."
-author: "dev_marketome"
-categories: ["Clinical Research"]
-featuredImage: "../images/2026/08/Untitleddesign5-ezgif.com-jpg-to-webp-converter.webp"
 ---
+
+![Clinical trial phases](../images/2026/08/Untitleddesign5-ezgif.com-jpg-to-webp-converter.webp)
 
 Clinical trials are how we actually find out whether a new medicine, treatment, or medical approach is safe and whether it works. But what really happens during one of these trials? And what do people actually mean when they talk about "phases"?
 
@@ -191,4 +190,3 @@ Yes, absolutely — a treatment can fail at any stage of development. Phase 3 tr
 
 Phased development lets researchers answer important questions progressively, one at a time. Rather than immediately exposing a huge population to an unproven treatment, researchers build up evidence step by step safety first, then dosing, then effectiveness, then long-term outcomes.
 
-Also Read: [Benefits of Transdermal Drug Delivery Systems](https://vascarta.com/benefits-of-transdermal-drug-delivery-systems/)

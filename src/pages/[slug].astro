@@ -1,44 +1,47 @@
 ---
 import type { GetStaticPaths } from 'astro';
 import { getCollection, render } from 'astro:content';
-import { Image } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
+import CtaBand from '../components/CtaBand.astro';
 
-// Pages and posts both live at the site root, matching the WordPress permalinks.
-// Home and Blog have their own templates.
+// Pages live at the site root, matching the WordPress permalinks. Home has its own template.
 export const getStaticPaths = (async () => {
-	const pages = (await getCollection('pages')).filter((p) => !['home', 'blog'].includes(p.id));
-	const posts = await getCollection('posts');
-	return [...pages, ...posts].map((entry) => ({ params: { slug: entry.data.slug }, props: { entry } }));
+	const pages = (await getCollection('pages')).filter((p) => p.id !== 'home');
+	return pages.map((entry) => ({ params: { slug: entry.data.slug }, props: { entry } }));
 }) satisfies GetStaticPaths;
 
 const { entry } = Astro.props;
-const { Content } = await render(entry);
-const post = entry.collection === 'posts' ? entry.data : null;
-const published = post && new Date(post.date.replace(' ', 'T'));
+const { toc, cta, slug } = entry.data;
+const { Content, headings } = await render(entry);
+
+// Fail the build if a jump link points at a heading that has been renamed.
+const targets = new Set([...headings.map((h) => h.slug), cta?.id]);
+for (const link of toc ?? []) {
+	if (!targets.has(link.href.slice(1))) throw new Error(`${entry.id}.md: toc link ${link.href} has no matching heading`);
+}
 ---
 
-<Layout
-	heading={entry.data.title}
-	title={entry.data.seoTitle}
-	description={entry.data.seoDescription}
-	parent={post ? { label: 'Blog', href: '/blog/' } : undefined}
-	noindex={entry.data.slug === 'thank-you'}
->
-	{
-		post && published && (
-			<p slot="subtitle" class="page-title__meta">
-				<time datetime={published.toISOString()}>
-					{published.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
-				</time>
-				{post.categories.length > 0 && <> · {post.categories.join(', ')}</>}
-			</p>
-		)
-	}
+<Layout heading={entry.data.title} title={entry.data.seoTitle} description={entry.data.seoDescription} noindex={slug === 'thank-you'}>
 	<div class="page-body">
-		<article class:list={['container', 'prose', `prose--${entry.data.slug}`]}>
-			{post?.featuredImage && <Image src={post.featuredImage} alt="" class="featured-image" loading="eager" />}
+		<article class:list={['container', 'prose', `prose--${slug}`]}>
+			{
+				toc && (
+					<nav class="jump-links" aria-label="On this page">
+						<span class="jump-links__label">On this page</span>
+						<ul>
+							{toc.map((link) => (
+								<li>
+									<a href={link.href} class:list={{ button: link.href === `#${cta?.id}` }}>
+										{link.label}
+									</a>
+								</li>
+							))}
+						</ul>
+					</nav>
+				)
+			}
 			<Content />
 		</article>
 	</div>
+	{cta && <CtaBand {...cta} />}
 </Layout>
