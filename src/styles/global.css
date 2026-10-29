@@ -408,19 +408,57 @@ img {
 }
 
 /* ---------- Home hero ---------- */
-/* The blood-cell render fills the lower part; its plain grey top (matched by
-   the gradient) holds the headline, with a soft glow to keep text legible. */
+/* Layers: grey gradient (the element), blood cells (::before, drifts on
+   scroll), then a frosted glow behind the text (::after) for contrast. */
 .hero {
-	background:
-		radial-gradient(ellipse 55% 45% at 50% 30%, rgb(236 241 243 / 0.92), rgb(236 241 243 / 0) 100%),
-		var(--hero-bg) center bottom / max(100%, 52rem) auto no-repeat,
-		linear-gradient(#dde5e7, #eef3f6 60%, #f5f9fc);
-	min-height: clamp(34rem, 64vw, 56rem);
+	position: relative;
+	isolation: isolate;
+	/* clip, not hidden: hidden would make the hero its own scroll container and freeze the parallax */
+	overflow: clip;
+	background: linear-gradient(#dde5e7, #eef3f6 60%, #f5f9fc);
+	min-height: clamp(28rem, 40vw, 36rem);
 	display: flex;
+	align-items: center;
 	text-align: center;
 }
+.hero::before,
+.hero::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+}
+/* Taller than the hero at the top so the parallax drift never shows an empty edge */
+.hero::before {
+	z-index: -2;
+	top: -25%;
+	background: var(--hero-bg) center bottom / max(100%, 52rem) auto no-repeat;
+}
+.hero::after {
+	z-index: -1;
+	background: radial-gradient(
+		ellipse 46rem 60% at 50% 50%,
+		rgb(240 244 246 / 0.94) 0%,
+		rgb(240 244 246 / 0.8) 50%,
+		rgb(240 244 246 / 0) 100%
+	);
+}
+@supports (animation-timeline: view()) {
+	@media (prefers-reduced-motion: no-preference) {
+		.hero::before {
+			animation: hero-drift linear both;
+			animation-timeline: view();
+			animation-range: exit;
+		}
+	}
+}
+@keyframes hero-drift {
+	to {
+		transform: translateY(20%);
+	}
+}
 .hero__inner {
-	padding-block: clamp(2.5rem, 5vw, 4rem) 0;
+	padding-block: clamp(3rem, 6vw, 4.5rem);
 }
 .hero h1 {
 	margin: 0 auto;
@@ -432,7 +470,8 @@ img {
 	max-width: 40rem;
 	margin: 1.25rem auto 0;
 	font-size: clamp(1rem, 1.6vw, 1.15rem);
-	color: var(--ink);
+	color: var(--navy);
+	text-shadow: 0 0 0.75rem rgb(240 244 246 / 0.9);
 }
 .hero__actions {
 	display: flex;
