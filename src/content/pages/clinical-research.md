@@ -19,7 +19,18 @@ Vascarta is currently clinically focused on two conditions with great unmet medi
 
 ## VASCARTA CLINICAL DEVELOPMENT STATUS BY HEALTH CONDITION
 
-![](../images/2025/04/Screenshot-2025-04-29-112755.png)
+<div class="status-table">
+<table>
+<thead>
+<tr><th rowspan="2">Drug Candidate</th><th rowspan="2">Indication</th><th colspan="5">Development Status</th></tr>
+<tr><th>Research</th><th>IND enabling</th><th>Phase I</th><th>Phase II</th><th>Phase III</th></tr>
+</thead>
+<tbody>
+<tr><td>Vasceptor® (VAS-101)</td><td>Osteoarthritis</td><td class="is-done"></td><td class="is-done"></td><td class="is-done"><a href="https://www.prnewswire.com/news-releases/vascarta-announces-positive-clinical-trial-results-for-topicaltransdermal-curcumin-gel-vas-101-in-knee-osteoarthritis-302731447.html">CSR</a></td><td></td><td></td></tr>
+<tr><td>Vasceptor® (VAS-101)</td><td>Sickle Cell Disease</td><td class="is-done"></td><td class="is-done"></td><td class="is-done"><a href="https://www.prnewswire.com/news-releases/vascarta-announces-phase-i-results-of-vas-101-administered-sublingually-in-sickle-cell-disease-patients-302809748.html">CSR</a></td><td></td><td></td></tr>
+</tbody>
+</table>
+</div>
 
 ![](../images/2025/01/Reserach.jpg)
 
@@ -35,12 +46,7 @@ Vascarta is currently clinically focused on two conditions with great unmet medi
 
 -   Curcumin is an anti-inflammatory compound often used to treat pain-related conditions, including osteoarthritis (OA). In a recent meta-analysis, it was concluded that based on the results of 23 studies and 2175 patients with knee OA, compared to a placebo, the oral administration of curcumin reduced self-reported pain as measured by the visual analogue scale pain score, and Western Ontario and McMaster Universities Arthritis Index. Moreover, compared with NSAIDs, curcumin alone and curcumin + NSAIDs (OR = 0.23, 95% CI: 0.06 to 0.9) had a reduced incidence of adverse reactions.
     -   Efficacy and safety of curcumin therapy for knee osteoarthritis: A Bayesian network meta-analysis
-
--   -   -   [https://pubmed.ncbi.nlm.nih.gov/38036015/](https://pubmed.ncbi.nlm.nih.gov/38036015/)
-
--   -   -   [https://pubmed.ncbi.nlm.nih](https://pubmed.ncbi.nlm.nih.gov/38036015/)
-[.gov/38036015/](https://pubmed.ncbi.nlm.nih.gov/38036015/)
-
+        -   [https://pubmed.ncbi.nlm.nih.gov/38036015/](https://pubmed.ncbi.nlm.nih.gov/38036015/)
 -   Although effectiveness against OA has been seen with curcumin taken orally, the therapeutic benefits of oral curcumin are limited due to its poor bioavailability (e.g., poorly absorbed; rapidly excreted) providing a clear rationale to topically/transdermally test Vasceptor® against OA. For example, in an unpublished study, curcumin was not detected in blood or plasma after the oral ingestion of curcumin; however, it was detected in blood for up to 6 hours after the transdermal delivery of Vasceptor®.
 -   Additional rationale for testing Vasceptor® include the many improvements in biomarkers of inflammation seen in rodent studies.
 

@@ -25,11 +25,11 @@ const { title, description, heading, noindex = false } = Astro.props;
 const docTitle = title?.trim() || (heading ? `${heading} | Vascarta` : 'Vascarta');
 const bandArt = await getImage({ src: molecule, format: 'webp', width: 880 });
 
-// The menu section labels the title band (skipped when it would repeat the
-// title), and each section places the molecule differently so visitors can
+// The menu section labels the title band (skipped when the title already contains
+// it), and each section places the molecule differently so visitors can
 // tell they've moved to another part of the site.
 const section = sectionFor(Astro.url.pathname);
-const label = section && !heading?.toLowerCase().startsWith(section.toLowerCase()) ? section : undefined;
+const label = section && !heading?.toLowerCase().includes(section.toLowerCase()) ? section : undefined;
 const artVariant = { About: 'a', Science: 'b', Partnering: 'c', News: 'd', Company: 'd' }[section ?? ''] ?? 'a';
 ---
 
@@ -62,5 +62,13 @@ const artVariant = { About: 'a', Science: 'b', Partnering: 'c', News: 'd', Compa
 		</main>
 		<Footer />
 		<BackToTop />
+		<script>
+			// Off-site links (including those written in page Markdown) open in a new tab.
+			for (const link of document.querySelectorAll<HTMLAnchorElement>('a[href^="http"]')) {
+				if (link.host === location.host) continue;
+				link.target = '_blank';
+				link.rel = 'noopener';
+			}
+		</script>
 	</body>
 </html>

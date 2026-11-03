@@ -1,13 +1,13 @@
 ---
-title: "Partnering"
+title: "Commercial Partnering"
 slug: "partnering"
 type: page
 url: "https://vascarta.com/partnering/"
 wpId: 12721
 date: "2025-01-13 07:07:53"
 modified: "2026-03-23 09:49:00"
-seoTitle: "Partner With Us to Advance Health Technologies | Vascarta "
-seoDescription: "Partner with Vascarta to advance drug delivery, diagnostics, and therapeutic innovation. Let’s build strategic collaborations that shape tomorrow’s care.\n"
+seoTitle: "Commercial Partnering Opportunities | Vascarta"
+seoDescription: "Partner with Vascarta to commercialize and advance drug delivery, diagnostics, and therapeutic innovation. Let’s build strategic collaborations that shape tomorrow’s care.\n"
 toc:
   - { label: "Market Research", href: "#market-research-for-selected-indications" }
   - { label: "Sickle Cell Disease", href: "#sickle-cell-disease-overview" }
@@ -17,13 +17,13 @@ toc:
 cta:
   id: "partner-with-us"
   heading: "Partner With Us"
-  text: "We invite prospective partners to contact Vascarta Chairman, CEO & President, Dr. Richard Prince."
+  text: "We invite prospective commercial partners to contact Vascarta Chairman, CEO & President, Dr. Richard Prince."
   actions:
     - { label: "Email Dr. Prince", href: "mailto:rprince@vascarta.com" }
     - { label: "Contact Us", href: "/contact-us/" }
 ---
 
-Vascarta seeks strategic partners to help develop and commercialize its unique technologies. We are dedicated to bringing to market New Molecular Entities (NMEs) that treat pain and inflammation. We have three foundational assets:
+Vascarta seeks strategic commercial partners to help develop and commercialize its unique technologies. We are dedicated to bringing to market New Molecular Entities (NMEs) that treat pain and inflammation. We have three foundational assets:
 
 **Asset #1** - A patented topical, transdermal delivery technology (Vasporta™) that facilitates superior clinical translation of small molecules compared to oral administration.
 
@@ -31,7 +31,7 @@ Vascarta seeks strategic partners to help develop and commercialize its unique t
 
 **Asset #2** - Our Lead Product Candidate Vasceptor® (VAS-101) harnesses the proven anti-inflammatory efficacy of curcumin through patented transdermal delivery which overcomes the limited bioavailability and suboptimal effectiveness of oral dosing.
 
--   Vasceptor® (VAS-101) is being clinically studied for its potential to enable significant advances in the treatment of Sickle Cell Disease and Osteoarthritis. Both of these are indications with large sales potential and substantial unmet medical needs. Phase 1 clinical trials for Sickle Cell Disease and Osteoarthritis were initiated 1Q2025 and expected to complete by 4Q2025.
+-   Vasceptor® (VAS-101) is being clinically studied for its potential to enable significant advances in the treatment of Sickle Cell Disease and Osteoarthritis. Both of these are indications with large commercial potential and substantial unmet medical needs. Phase 1 clinical trials for Sickle Cell Disease and Osteoarthritis were initiated 1Q2025 and expected to complete by 4Q2025.
 -   Moreover, Vasceptor® has demonstrated promising pre-clinical efficacy in several additional health conditions including Red Blood Cell Preservation & Storage, Hypertension/High blood pressure, and Inflammaging.
 
 **Asset #3** - Exclusive license rights to a novel method for making existing cancer therapies safer and more effective through unique and complementary mechanisms of action via new and unique linker chemistry.
@@ -41,7 +41,7 @@ Vascarta seeks strategic partners to help develop and commercialize its unique t
 
 ## Market Research For Selected Indications
 
-Please see below for Vascarta’s assessment of marketplace opportunities in:
+Please see below for Vascarta’s assessment of commercial opportunities in:
 
 -   Sickle Cell Disease
 -   Osteoarthritis
@@ -172,5 +172,5 @@ There is a substantial unmet need given the relative 5-year survivability of Gli
 
 [https://ventures.yale.edu/news/yale-spinout-modifi-biosciences-acquired-merck](https://ventures.yale.edu/news/yale-spinout-modifi-biosciences-acquired-merck)
 
-Conservative annual net sales projections for the Vascarta anti-cancer linking technology are $300 million for Glioblastoma and over $400 million for Pancreatic Cancer.
+Conservative annual net sales projections for commercialization of the Vascarta anti-cancer linking technology are $300 million for Glioblastoma and over $400 million for Pancreatic Cancer.
 

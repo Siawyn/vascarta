@@ -24,7 +24,9 @@ The Vascarta patent portfolio offers robust, multi-layered protection that signi
 
 We also have exclusive license rights to a novel method for making existing cancer therapies safer and more effective through unique and complementary mechanisms of action via unique linker chemistry.
 
-See **Issued Patents** and **Pending Patents** in the table below:
+See Issued Patents (Table 1) and Pending Patents (Table 2) below.
+
+### Table 1: Issued Patents
 
 | Patent Number | Date Issued | Description |
 | --- | --- | --- |
@@ -45,6 +47,8 @@ See **Issued Patents** and **Pending Patents** in the table below:
 | US 12,611,431 | Apr 28, 2026 | Approach to Sustained Production and Delivery of Nitric Oxide and S-Nitrosothiols |
 | Australia 2025200403 | May 28, 2026 | Compositions for blood storage and transfusions |
 | Korea 10-30007473 | Aug 18, 2026 | Compositions for blood storage and transfusions |
+
+### Table 2: Pending Patents
 
 | Patent no. | Date Filed | Description |
 | --- | --- | --- |
@@ -67,10 +71,6 @@ See **Issued Patents** and **Pending Patents** in the table below:
 | U.S. 18/487,659 | Filed Oct. 16, 2023 | Nitric Oxide Releasing Device |
 | U.S. 18/794,030 | Filed Aug. 5, 2024 | Transdermal Delivery Formulations |
 | U.S. 18/944,844 | Filed Nov. 12, 2024 | Transdermal Delivery Formulations |
-| India 202514005418 | Filed Jan. 23, 2025 | Composition for Blood Storage and Transfusions |
-| India 202317014748 | Filed Mar. 5, 2023 | Transdermal Delivery Formulations |
-| Japan 2025-008944 | Filed Jan. 22, 2025 | Composition for Blood Storage and Transfusions |
-| Japan 2024-157891 | Filed Sep. 12, 2024 | Transdermal Delivery Formulations |
 
 Anti-Cancer Linker Chemistry Patents Status
 

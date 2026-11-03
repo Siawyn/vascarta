@@ -432,7 +432,11 @@ img {
 .hero::before {
 	z-index: -2;
 	top: -25%;
-	background: var(--hero-bg) center bottom / max(100%, 52rem) auto no-repeat;
+	/* Three-quarter width shows more of the cells; they stream in from the left
+	   edge, so the image is anchored there and faded out where it ends on the right. */
+	--hero-bg-width: max(75%, 52rem);
+	background: var(--hero-bg) left bottom / var(--hero-bg-width) auto no-repeat;
+	mask-image: linear-gradient(to right, #000 calc(var(--hero-bg-width) - 12rem), transparent var(--hero-bg-width));
 }
 .hero::after {
 	z-index: -1;
@@ -710,6 +714,35 @@ img {
 	padding: 0.5rem 1.25rem;
 	border-left: 4px solid var(--teal);
 	background: var(--surface);
+}
+/* Title set above an image in HTML rather than baked into it */
+.prose .figure-title {
+	margin: 2rem 0 -0.5rem;
+	text-align: center;
+	color: var(--navy);
+	font-family: var(--font-display);
+	font-size: clamp(1.4rem, 3vw, 1.9rem);
+	font-weight: 700;
+}
+
+/* Clinical development status: bars fill the completed stages */
+.status-table th,
+.status-table td {
+	text-align: center;
+	vertical-align: middle;
+	border: 1px solid var(--line);
+}
+.status-table tr:nth-child(even) td:not(.is-done) {
+	background: none;
+}
+/* tr in the selector so it outranks the zebra striping on .prose tables */
+.status-table tr td.is-done {
+	background: #0070c0;
+	border-color: #fff;
+}
+.status-table td.is-done a {
+	color: #fff;
+	text-decoration: underline;
 }
 
 /* Long science and business pages: text, images and tables share one column width */

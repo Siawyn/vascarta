@@ -54,5 +54,4 @@ Many of the preclinical studies listed on the Media Page \[[Newsroom, Media High
 VAS-101 lowered Cisplatin-induced production of IL-17 which was shown to be directly implicated in neuro-inflammatory damage to the dorsal root ganglia and hippocampus-key components of the central nervous system linked to pain. [VAS-101 Attenuates CIPN in Breast Cancer](/docs/VAS-101-Attenuates-CIPN-in-Breast-Cancer.pdf)
 
 -   **VAS-101 limited the development of neurological side effects of Cisplatin treated mice with human breast cancer. Significance.**
-
--   -   Serious neurological side effects from chemotherapy (as well as radiation therapy and Immunotherapy) limit dosing. Eliminating CIPN-related side effects should allow for more effective and concentrated combination therapeutic strategies.
+    -   Serious neurological side effects from chemotherapy (as well as radiation therapy and Immunotherapy) limit dosing. Eliminating CIPN-related side effects should allow for more effective and concentrated combination therapeutic strategies.
