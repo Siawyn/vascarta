@@ -932,6 +932,101 @@ img {
 	font-weight: 600;
 }
 
+/* Contact page: intro across the top, contact cards beside the form on wide screens */
+.prose--contact-us {
+	max-width: 66rem;
+}
+@media (min-width: 960px) {
+	.prose--contact-us {
+		display: grid;
+		grid-template-columns: 3fr 8fr;
+		gap: 0 2.5rem;
+		align-items: start;
+	}
+	.prose--contact-us > :first-child {
+		grid-column: 1 / -1;
+		margin-bottom: 2rem;
+	}
+	.prose--contact-us .contact-cards {
+		grid-template-columns: 1fr;
+		margin-top: 0;
+	}
+	.prose--contact-us .contact-form {
+		margin-top: 0;
+	}
+}
+
+/* Contact form (src/components/ContactForm.astro) */
+.contact-form {
+	margin-top: 3rem;
+	padding: clamp(1.5rem, 4vw, 2.5rem);
+	background: var(--surface);
+	border-radius: var(--radius);
+}
+.prose .contact-form h2 {
+	margin-top: 0;
+}
+.contact-form form {
+	display: grid;
+	gap: 1.25rem;
+}
+.contact-form__grid {
+	display: grid;
+	gap: 1.25rem;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+}
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+	width: 100%;
+	padding: 0.7rem 0.85rem;
+	border: 1px solid #c5cdd9;
+	border-radius: 6px;
+	background: #fff;
+	color: var(--ink);
+	font: inherit;
+	font-weight: 400;
+}
+.contact-form textarea {
+	resize: vertical;
+}
+.contact-form ::placeholder,
+.contact-form select:has(option[value='']:checked) {
+	color: #6b7686;
+	opacity: 1;
+}
+.contact-form option {
+	color: var(--ink);
+}
+.contact-form input:focus-visible,
+.contact-form select:focus-visible,
+.contact-form textarea:focus-visible {
+	outline: 2px solid var(--teal);
+	outline-offset: 1px;
+	border-color: var(--teal-dark);
+}
+.contact-form__trap {
+	position: absolute;
+	left: -9999px;
+}
+.contact-form__status {
+	margin: 0;
+	padding: 0.75rem 1rem;
+	border-radius: 6px;
+	background: #e6f7f5;
+}
+.contact-form__status.is-error {
+	background: #fdecec;
+	color: #8a1c1c;
+}
+.contact-form .button {
+	justify-self: start;
+}
+.contact-form .button:disabled {
+	opacity: 0.6;
+	cursor: wait;
+}
+
 /* Directions: numbered steps (h3 + p pairs laid out as columns) */
 .steps {
 	counter-reset: step;

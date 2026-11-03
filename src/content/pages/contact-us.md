@@ -8,6 +8,7 @@ date: "2021-07-30 09:10:33"
 modified: "2026-03-23 09:49:52"
 seoTitle: "Contact Vascarta | Partnering, Science & Media Inquiries"
 seoDescription: "Contact Vascarta about partnering, scientific collaboration, media and corporate development inquiries."
+contactForm: true
 ---
 
 We welcome inquiries related to partnerships, scientific collaboration, media, and corporate development.

@@ -1,5 +1,15 @@
 {
   "name": "vascarta",
   "compatibility_date": "2026-10-26",
-  "assets": { "directory": "./dist" }
+  // Static files are served straight from dist/; the Worker only runs when no
+  // file matches (the contact form endpoint, and 404s).
+  "main": "worker/index.ts",
+  "assets": { "directory": "./dist", "binding": "ASSETS" },
+  "vars": {
+    // Test recipient for now; switch to rprince@vascarta.com once approved.
+    "CONTACT_TO": "rich@helloig.com",
+    // Must be a verified Postmark sender (a Sender Signature, or any address @vascarta.com once the domain is verified).
+    "CONTACT_FROM": "Vascarta Website <rich@helloig.com>"
+  }
+  // Secrets (never in this file): npx wrangler secret put POSTMARK_TOKEN / TURNSTILE_SECRET
 }

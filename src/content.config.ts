@@ -45,6 +45,8 @@ const pages = defineCollection({
 		toc: z.array(link).optional(),
 		/** Highlighted call-to-action row after the content. */
 		cta: cta.optional(),
+		/** Show the contact form (src/components/ContactForm.astro) after the content. */
+		contactForm: z.boolean().optional(),
 	}),
 });
 

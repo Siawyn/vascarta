@@ -3,6 +3,7 @@ import type { GetStaticPaths } from 'astro';
 import { getCollection, render } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
 import CtaBand from '../components/CtaBand.astro';
+import ContactForm from '../components/ContactForm.astro';
 
 // Pages live at the site root, matching the WordPress permalinks. Home has its own template.
 export const getStaticPaths = (async () => {
@@ -11,7 +12,7 @@ export const getStaticPaths = (async () => {
 }) satisfies GetStaticPaths;
 
 const { entry } = Astro.props;
-const { toc, cta, slug } = entry.data;
+const { toc, cta, contactForm, slug } = entry.data;
 const { Content, headings } = await render(entry);
 
 // Fail the build if a jump link points at a heading that has been renamed.
@@ -41,6 +42,7 @@ for (const link of toc ?? []) {
 				)
 			}
 			<Content />
+			{contactForm && <ContactForm />}
 		</article>
 	</div>
 	{cta && <CtaBand {...cta} />}

@@ -1,0 +1,5 @@
+# Copy to .dev.vars for `npx wrangler dev`. These defaults never send real email:
+# POSTMARK_API_TEST is Postmark's test token (accepted, not delivered) and the
+# Turnstile value is Cloudflare's always-pass test secret.
+POSTMARK_TOKEN=POSTMARK_API_TEST
+TURNSTILE_SECRET=1x0000000000000000000000000000000AA

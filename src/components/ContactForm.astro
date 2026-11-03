@@ -1,0 +1,76 @@
+---
+// Posts to the Worker at /api/contact (worker/index.ts), which checks Turnstile
+// and sends the message through Postmark.
+
+// Public Turnstile site key (safe to commit). Hostnames allowed for this widget:
+// vascarta.com, vascarta.rich-866.workers.dev, localhost. For `wrangler dev`, the
+// matching always-pass test secret in .dev.vars.example works with Cloudflare's
+// test site key 1x00000000000000000000AA.
+const TURNSTILE_SITE_KEY = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY ?? '0x4AAAAAAFr26Kcul6OAXx6m';
+
+// Keep in sync with TOPICS in worker/index.ts.
+const topics = ['Partnering', 'Scientific collaboration', 'Media', 'Corporate development', 'Other'];
+---
+
+<section class="contact-form" id="contact-form" aria-labelledby="contact-form-heading">
+	<h2 id="contact-form-heading">Send a Message</h2>
+	<form method="post" action="/api/contact" novalidate>
+		<!-- Placeholders instead of visible labels; aria-label keeps each field named for screen readers. -->
+		<div class="contact-form__grid">
+			<input name="name" aria-label="Name" placeholder="Name *" autocomplete="name" required maxlength="200" />
+			<input name="email" type="email" aria-label="Email" placeholder="Email *" autocomplete="email" required maxlength="254" />
+			<input name="phone" type="tel" aria-label="Phone" placeholder="Phone" autocomplete="tel" maxlength="40" />
+			<select name="topic" aria-label="Topic">
+				<option value="" selected disabled>Topic</option>
+				{topics.map((topic) => <option>{topic}</option>)}
+			</select>
+		</div>
+		<textarea name="message" aria-label="Message" placeholder="Message *" rows="6" required maxlength="5000"></textarea>
+		<!-- Honeypot: hidden from people, filled in by bots -->
+		<label class="contact-form__trap" aria-hidden="true">
+			Website <input name="website" tabindex="-1" autocomplete="off" />
+		</label>
+		<div class="cf-turnstile" data-sitekey={TURNSTILE_SITE_KEY}></div>
+		<p class="contact-form__status" role="status" aria-live="polite" hidden></p>
+		<button type="submit" class="button">Send Message</button>
+	</form>
+</section>
+
+<script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script>
+	const form = document.querySelector<HTMLFormElement>('#contact-form form')!;
+	const status = form.querySelector<HTMLElement>('.contact-form__status')!;
+	const button = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
+
+	const show = (message: string, isError: boolean) => {
+		status.textContent = message;
+		status.classList.toggle('is-error', isError);
+		status.hidden = false;
+	};
+
+	// Without JavaScript the form still posts and the Worker redirects back with ?error=1.
+	if (new URLSearchParams(location.search).has('error')) {
+		show('Sorry, your message couldn’t be sent. Please check the form and try again.', true);
+	}
+
+	form.addEventListener('submit', async (event) => {
+		event.preventDefault();
+		if (!form.reportValidity()) return;
+		button.disabled = true;
+		status.hidden = true;
+		try {
+			const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+			const result = (await res.json()) as { ok: boolean; message: string };
+			if (result.ok) {
+				location.href = '/thank-you/';
+				return;
+			}
+			show(result.message, true);
+		} catch {
+			show('Sorry, something went wrong. Please try again or email us directly.', true);
+		}
+		// Turnstile tokens are single-use, so get a fresh one before the next attempt.
+		(window as { turnstile?: { reset(): void } }).turnstile?.reset();
+		button.disabled = false;
+	});
+</script>
