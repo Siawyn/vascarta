@@ -66,10 +66,11 @@ async function handleContact(request: Request, env: Env): Promise<Response> {
 		return reply(false, 'The contact form isn’t available right now. Please email us instead.', 500);
 	}
 
-	const human = await verifyTurnstile(field('cf-turnstile-response'), request.headers.get('CF-Connecting-IP'), env.TURNSTILE_SECRET);
+	const ip = request.headers.get('CF-Connecting-IP');
+	const human = await verifyTurnstile(field('cf-turnstile-response'), ip, env.TURNSTILE_SECRET);
 	if (!human) return reply(false, 'We couldn’t verify you’re human. Please try again.', 400);
 
-	const sent = await sendEmail(data, env);
+	const sent = await sendEmail(data, { formUrl: `${new URL(request.url).host}/contact-us/`, ip }, env);
 	if (!sent) return reply(false, 'Sorry, your message couldn’t be sent. Please try again or email us directly.', 502);
 
 	return reply(true, 'Thank you. Your message has been sent.', 200);
@@ -88,20 +89,49 @@ async function verifyTurnstile(token: string, ip: string | null, secret: string)
 }
 
 type Submission = { name: string; email: string; phone: string; topic: string; message: string };
+/** Where the submission came from, for the trace line at the bottom of the email. */
+type Origin = { formUrl: string; ip: string | null };
 
-async function sendEmail(data: Submission, env: Env): Promise<boolean> {
-	// Strip characters that could break the Reply-To display name.
+async function sendEmail(data: Submission, origin: Origin, env: Env): Promise<boolean> {
+	// Strip characters that could break a From/Reply-To display name.
 	const displayName = data.name.replace(/["\r\n<>]/g, '');
-	const rows: [string, string][] = [
-		['Name', data.name],
-		['Email', data.email],
-		['Phone', data.phone || '—'],
+	// Show the visitor's name as the sender, sent from the verified address in CONTACT_FROM.
+	const fromAddress = env.CONTACT_FROM.match(/<([^>]+)>/)?.[1] ?? env.CONTACT_FROM;
+	const details: [string, string][] = [
+		['Contact', `${data.name} <${data.email}>`],
+		...(data.phone ? [['Phone', data.phone] as [string, string]] : []),
 		['Topic', data.topic],
 	];
-	const text = `${rows.map(([k, v]) => `${k}: ${v}`).join('\n')}\n\n${data.message}\n`;
-	const html = `<table cellpadding="4">${rows
-		.map(([k, v]) => `<tr><th align="left">${k}</th><td>${escapeHtml(v)}</td></tr>`)
-		.join('')}</table><p style="white-space:pre-wrap">${escapeHtml(data.message)}</p>`;
+	const footer = [
+		`This message was sent from the contact form on ${origin.formUrl}. Replies will be sent to the originator (${data.email}).`,
+		origin.ip ?? '',
+	];
+
+	const text = [
+		'Website Contact',
+		'',
+		...details.map(([k, v]) => `${k}: ${v}`),
+		'Message:',
+		data.message,
+		'',
+		'_'.repeat(54),
+		...footer,
+	].join('\n');
+
+	const html = `<div style="font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.45;color:#1a1a1a">
+<h1 style="margin:0 0 16px;font-size:28px">Website Contact</h1>
+${details
+	.map(([k, v]) =>
+		k === 'Contact'
+			? `<b>Contact:</b> ${escapeHtml(data.name)} &lt;<a href="mailto:${escapeHtml(data.email)}">${escapeHtml(data.email)}</a>&gt;<br>`
+			: `<b>${k}:</b> ${escapeHtml(v)}<br>`,
+	)
+	.join('\n')}
+<b>Message:</b>
+<div style="white-space:pre-wrap;margin-top:4px">${escapeHtml(data.message)}</div>
+<hr style="margin:32px 0 6px;border:0;border-top:1px solid #999;width:400px;max-width:100%;text-align:left">
+<div style="font-size:11px;color:#333">This message was sent from the contact form on <a href="https://${escapeHtml(origin.formUrl)}">${escapeHtml(origin.formUrl)}</a>. Replies will be sent to the originator (<a href="mailto:${escapeHtml(data.email)}">${escapeHtml(data.email)}</a>).<br>${escapeHtml(origin.ip ?? '')}</div>
+</div>`;
 
 	const res = await fetch('https://api.postmarkapp.com/email', {
 		method: 'POST',
@@ -111,7 +141,7 @@ async function sendEmail(data: Submission, env: Env): Promise<boolean> {
 			'X-Postmark-Server-Token': env.POSTMARK_TOKEN,
 		},
 		body: JSON.stringify({
-			From: env.CONTACT_FROM,
+			From: `"${displayName}" <${fromAddress}>`,
 			To: env.CONTACT_TO,
 			ReplyTo: `"${displayName}" <${data.email}>`,
 			Subject: `Website inquiry: ${data.topic} from ${displayName}`,
