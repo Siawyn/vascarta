@@ -183,9 +183,22 @@ Focus: Transfusion medicine – RBC stabilization, blood storage, traumatic brai
 -   **National Heart, Lung and Blood Institutes / National Institutes of Health**
     -   Sickle Cell Genetics and Pathophysiology.
 
-## BUSINESS CONSULTANTS
+## CONSULTING TEAM
 
-<div class="people">
+<div class="people people--short">
+
+<div class="person">
+
+![Eze Abosi](../images/2026/10/eze-headshot.jpg)
+
+<div class="person__body">
+
+### Eze Abosi – Business Development
+
+20+ years of experience as a healthcare executive in strategic partnerships and commercialization. Extensive network of pharmaceutical, payor, provider and policy stakeholders to support BD and strategic alliances.
+
+</div>
+</div>
 
 <div class="person">
 
@@ -193,9 +206,7 @@ Focus: Transfusion medicine – RBC stabilization, blood storage, traumatic brai
 
 <div class="person__body">
 
-### Kelli Barbour
-
-<p class="person__role">Business Development</p>
+### Kelli Barbour – Business Development
 
 25+ years in broadcast, digital media, and out-of-home sales at national media companies including Radio One, iHeartMedia, and Clear Channel Outdoor, developing partnerships through strategic initiatives for SMBs, healthcare, government, and nonprofit organizations.
 
@@ -204,15 +215,13 @@ Focus: Transfusion medicine – RBC stabilization, blood storage, traumatic brai
 
 <div class="person">
 
-![Eze Abosi](../images/2026/10/eze-headshot.jpg)
+![Rich Harris](../images/2026/11/rich-harris.jpg)
 
 <div class="person__body">
 
-### Eze Abosi
+### Rich Harris – Digital Development
 
-<p class="person__role">Business Development</p>
-
-Eze is a healthcare executive with 20 plus years of experience as a commercialization and partnerships leader. He will leverage his extensive network of pharmaceutical, payor, provider and policy stakeholders to support business development and strategic alliances on behalf of Vascarta.
+20 years in web development, digital security, marketing, and creative services. Founder of Insomnia Graphix. Previously at Delta Galil, supporting retail partners including CVS, Target, Walmart, JCPenney, and Victoria's Secret.
 
 </div>
 </div>
@@ -223,9 +232,7 @@ Eze is a healthcare executive with 20 plus years of experience as a commercializ
 
 <div class="person__body">
 
-### David Hymson
-
-<p class="person__role">Communications</p>
+### David Hymson – Communications
 
 40 Years in healthcare pharmacy, marketing, and advertising at leading companies including Procter & Gamble Healthcare, Saatchi & Saatchi Healthcare, and Grey Healthcare Group.
 
@@ -238,26 +245,22 @@ Eze is a healthcare executive with 20 plus years of experience as a commercializ
 
 <div class="person__body">
 
-### Paul Sklar
+### Paul Sklar – Commercial
 
-<p class="person__role">Commercial</p>
-
-40 Years at GSK Consumer Healthcare in Innovation, Rx-to-OTC Switch, Business Development, External Innovation, and Brand Management.
+40 Years at GSK Consumer Healthcare in Innovation, Rx-to-OTC Switch, BD, External Innovation, Brand Management.
 
 </div>
 </div>
 
 <div class="person">
 
-![Charles W. Stark, Pharm.D.](../images/2025/04/unnamed-1.jpg)
+![Charles Stark, Pharm.D.](../images/2025/04/unnamed-1.jpg)
 
 <div class="person__body">
 
-### Charles W. Stark, Pharm.D.
+### Charles Stark, Pharm.D. – Regulatory and Clinical
 
-<p class="person__role">Regulatory and Clinical</p>
-
-Charlie has 35+ years of experience in drug development. Initially at The Lundquist Institute at Harbor-UCLA and USC. He was a Director at Pfizer, Dendreon, and Bavarian Nordic. He’s an Executive V.P. at Emmaus Medical for the past 11 years. Dr. Stark developed and obtained FDA approval for the second therapy ever for sickle cell disease. Charlie has been an Adjunct Assistant Professor of Drug Development at the USC Alfred E. Mann School of Pharmacy since 1991.
+35+ years of experience in drug development. Started at The Lundquist Institute at Harbor-UCLA and USC, followed by Director roles at Pfizer, Dendreon, Bavarian Nordic, and then EVP at Emmaus Medical. Achieved FDA approval for Endari for Sickle Cell Disease.
 
 </div>
 </div>

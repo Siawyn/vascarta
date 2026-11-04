@@ -11,7 +11,7 @@ export const primaryNav: NavItem[] = [
 			{ label: 'Leadership Team', href: '/about/#leadership-team' },
 			{ label: 'Scientific Advisors', href: '/about/#scientific-advisor' },
 			{ label: 'Scientific Collaborators', href: '/about/#scientific-collaborators' },
-			{ label: 'Business Consultants', href: '/about/#business-consultants' },
+			{ label: 'Consulting Team', href: '/about/#consulting-team' },
 		],
 	},
 	{

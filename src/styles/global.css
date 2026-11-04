@@ -871,6 +871,13 @@ img {
 		grid-template-columns: 9rem 1fr;
 		align-items: start;
 	}
+	/* Bios shorter than the headshot sit centred beside it */
+	.people--short .person {
+		align-items: center;
+	}
+	.people--short .person__body > :last-child {
+		margin-bottom: 0;
+	}
 }
 .person img {
 	margin: 0;
