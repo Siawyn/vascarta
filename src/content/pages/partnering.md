@@ -135,7 +135,7 @@ As described in the slides below, there are many Osteoarthritis sufferers, but c
 
 ## Vasceptor® Is A Potential Solution for OA Patients
 
--   Highly effective anti-inflammatory & anti-pain effects
+-   Anti-inflammatory & anti-pain effects
 -   Fast acting
 -   Convenient dosing
     -   Once daily or LESS frequently
