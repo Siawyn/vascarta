@@ -27,7 +27,7 @@ Vascarta seeks strategic commercial partners to help develop and commercialize i
 
 **Asset #1** - A patented topical, transdermal delivery technology (Vasporta™) that facilitates superior clinical translation of small molecules compared to oral administration.
 
--   The Vasporta™ technology has directly led to our lead product candidate Vasceptor® (VAS-101) which effectively delivers curcumin transdermally.  Moreover, Vascarta already has successfully applied the Vasporta™ technology to other compounds beyond the curcumin used in Vasceptor®.
+-   The Vasporta™ technology has directly led to our lead product candidate Vasceptor® (VAS-101) which delivers curcumin transdermally and transmucosally.  Moreover, Vascarta already has successfully applied the Vasporta™ technology to other compounds beyond the curcumin used in Vasceptor®.
 
 **Asset #2** - Our Lead Product Candidate Vasceptor® (VAS-101) harnesses the proven anti-inflammatory efficacy of curcumin through patented transdermal delivery which overcomes the limited bioavailability and suboptimal effectiveness of oral dosing.
 
