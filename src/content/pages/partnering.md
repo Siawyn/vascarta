@@ -50,7 +50,7 @@ Please see below for Vascarta’s assessment of commercial opportunities in:
 
 ## Sickle Cell Disease Overview
 
-As described below, Sickle Cell Disease has suboptimal approved therapies with unmet needs that may be addressed by Vasceptor®. We anticipate that addressing these unmet needs could generate annual Vasceptor® (VAS-101) sales of $0.5 billion (USD) in the USA and Europe:
+As described below, Sickle Cell Disease has suboptimal approved therapies with unmet needs that may be addressed by Vasceptor®. Commercial projections on file.
 
 ## Suboptimal Approved Sickle Cell Disease (SCD) Therapies
 
