@@ -271,7 +271,7 @@ Focus: Transfusion medicine – RBC stabilization, blood storage, traumatic brai
 
 ### Charles Stark, Pharm.D. – Regulatory and Clinical
 
-35+ years of experience in drug development. Started at The Lundquist Institute at Harbor-UCLA and USC, followed by Director roles at Pfizer, Dendreon, Bavarian Nordic, and then EVP at Emmaus Medical. Achieved FDA approval for Endari for Sickle Cell Disease.
+35 Years in drug development. Worked at The Lundquist Institute at Harbor-UCLA and USC; Director roles at Pfizer, Dendreon, Bavarian Nordic, EVP at Emmaus Medical. Achieved FDA approval for Endari for Sickle Cell Disease.
 
 </div>
 </div>
