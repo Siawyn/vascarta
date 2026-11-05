@@ -25,7 +25,7 @@ home:
       text: "A patented topical system that enhances absorption, bypasses oral bioavailability issues, and offers a needle-free alternative to injections."
       link: { label: "Our patents", href: "/patents/" }
     - title: "Our Lead Product Candidate: VAS-101"
-      text: "Harnesses the established anti-inflammatory and pain-relieving properties of curcumin through transdermal delivery which overcomes the limited bioavailability and suboptimal effectiveness of oral dosing. Phase 1b clinical trials for Sickle Cell Disease and Osteoarthritis completed."
+      text: "Harnesses the established anti-inflammatory and pain-relieving properties of curcumin through transdermal or transmucosal delivery which overcomes the limited bioavailability and suboptimal effectiveness of oral dosing. Phase 1b clinical trials for Sickle Cell Disease and Osteoarthritis completed."
       link: { label: "Clinical research", href: "/clinical-research/" }
     - title: "Targeted Cancer Therapeutics"
       text: "Novel linker chemistry licensed from CUNY that combines curcumin with approved cancer drugs designed to improve efficacy and reduce side effects."
