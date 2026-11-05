@@ -12,7 +12,7 @@ toc:
   - { label: "Market Research", href: "#market-research-for-selected-indications" }
   - { label: "Sickle Cell Disease", href: "#sickle-cell-disease-overview" }
   - { label: "Osteoarthritis", href: "#osteoarthritis-overview" }
-  - { label: "Oncology", href: "#glioblastoma-and-pancreatic-cancer-financial-opportunity-overview" }
+  - { label: "Oncology", href: "#glioblastoma-and-pancreatic-cancer-opportunity-overview" }
   - { label: "Partner With Us", href: "#partner-with-us" }
 cta:
   id: "partner-with-us"
