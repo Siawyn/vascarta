@@ -96,7 +96,7 @@ As described below, Sickle Cell Disease has suboptimal approved therapies with u
 -   **Global SCD Market:** Estimated to garner around USD $50.45 billion by 2032 and is expanding at a healthy CAGR of 35.1% from 2023 to 2032
 -   BioPharma is heavily invested in SCD R&D
 -   High reimbursement for sickle cell therapies has been established in the USA & EU
--   Commercial projections on file
+-   *Commercial projections on file
 -   EX-US (other than EU) not included in Vascarta® financial model
 
 \* Vascarta Internal comprehensive financial model available for review
