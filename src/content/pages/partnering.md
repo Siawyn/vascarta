@@ -36,7 +36,7 @@ Vascarta seeks strategic commercial partners to help develop and commercialize i
 
 **Asset #3** - Exclusive license rights to a novel method for making existing cancer therapies safer and more effective through unique and complementary mechanisms of action via unique linker chemistry.
 
--   This “STO” technology already has yielded promising preclinical results against Glioblastoma and Pancreatic Cancer. The technology can also be applied to other solid forms of cancer.
+-   The “STO” technology already has yielded promising preclinical results in Glioblastoma and Pancreatic Cancer. The technology can also be applied to other solid forms of cancer.
 -   In addition, a pharmaceutical partner may use Vascarta’s Vasporta™ and anti-cancer linking technologies to simplify drug delivery, increase bioavailability of oral administered assets, improve drug efficacy, improve safety profile, and/or strengthen patent protection of its own molecules.
 
 ## Market Research For Selected Indications
