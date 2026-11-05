@@ -18,7 +18,7 @@ home:
       - { label: "Partner With Us", href: "/partnering/#partner-with-us" }
   intro:
     eyebrow: "What We Do"
-    heading: "Innovating treatments for chronic diseases via transdermal loading of drugs into circulating blood cells for targeted anti-inflammatory activity"
+    heading: "Innovating treatments for chronic diseases and cancer via transdermal loading of drugs into circulating blood cells for targeted anti-inflammatory activity"
     text: "Leading areas of study are Sickle Cell Disease, Osteoarthritis, and Cancer."
   assets:
     - title: "Vasporta™ Transdermal Delivery"
