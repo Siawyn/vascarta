@@ -138,8 +138,7 @@ As described in the slides below, there are many Osteoarthritis sufferers, but c
 -   Anti-inflammatory & anti-pain effects
 -   Fast acting
 -   Convenient dosing
-    -   Once daily or LESS frequently
--   Strong safety
+-   Favorable safety
     -   NO addiction
     -   NO cardiovascular, kidney, liver, or GI side effects
     -   Only known “side effect” is yellow color where product is applied
