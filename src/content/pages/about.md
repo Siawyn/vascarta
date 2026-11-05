@@ -26,7 +26,7 @@ Vascarta is a clinical-stage pharmaceutical company built on three core assets f
 
 -   **Vasporta™** – A patented transdermal delivery technology designed to improve absorption and eliminate the need for injections. Currently in clinical use for **Sickle Cell Disease** and **Osteoarthritis**, with promising preclinical results in **Red Blood Cell Preservation, Hypertension,** and **Aging**.
 -   **VAS-101 (Vasceptor®) -** Harnesses the established anti-inflammatory and pain-relieving properties of curcumin through transdermal or transmucosal delivery which overcomes the limited bioavailability and suboptimal effectiveness of oral dosing.
--   **Oncology Linker Platform** – Exclusively licensed technology that links curcumin with existing cancer drugs to improve efficacy and reduce side effects. Strong preclinical outcomes in **Brain Cancer** and **Pancreatic Cancer** support broader application in oncology.
+-   **Oncology Linker Platform** – Exclusively licensed technology that links curcumin with existing cancer drugs to improve efficacy and reduce side effects. Promising preclinical outcomes in **Brain Cancer** and **Pancreatic Cancer** support broader application in oncology.
 
 </div>
 </div>
