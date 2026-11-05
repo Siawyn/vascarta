@@ -28,7 +28,7 @@ home:
       text: "Harnesses the established anti-inflammatory and pain-relieving properties of curcumin through transdermal delivery which overcomes the limited bioavailability and suboptimal effectiveness of oral dosing. Phase 1b clinical trials for Sickle Cell Disease and Osteoarthritis completed."
       link: { label: "Clinical research", href: "/clinical-research/" }
     - title: "Targeted Cancer Therapeutics"
-      text: "Novel linker chemistry licensed from CUNY that combines curcumin with approved cancer drugs to improve efficacy and reduce side effects."
+      text: "Novel linker chemistry licensed from CUNY that combines curcumin with approved cancer drugs designed to improve efficacy and reduce side effects."
       link: { label: "Pre-clinical research", href: "/pre-clinical-research/" }
   news:
     - title: "Vascarta Outlines VAS-101’s (Vasceptor®) Potential as a Non-Opioid Advance in Pain Medicine Across Sickle Cell Disease, Osteoarthritis, and Cancer"
