@@ -101,7 +101,7 @@ As described below, Sickle Cell Disease has suboptimal approved therapies with u
 
 ## Osteoarthritis Overview
 
-As described in the slides below, there are many Osteoarthritis sufferers, but current medications have substantial limitations that may be addressed by VAS-101 (Vasceptor®). Addressing these needs could generate annual sales of $1 billion (USD) in the USA alone:
+As described in the slides below, there are many Osteoarthritis sufferers, but current medications have substantial limitations that may be addressed by VAS-101 (Vasceptor®).
 
 ## Large Number of Osteoarthritis (OA) Sufferers
 
