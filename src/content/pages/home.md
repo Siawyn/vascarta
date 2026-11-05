@@ -12,7 +12,7 @@ seoDescription: "Vascarta is a clinical-stage pharmaceutical company developing 
 home:
   hero:
     heading: "Advancing Treatments for Pain and Inflammation"
-    text: "Vascarta is a clinical-stage pharmaceutical company built on three core assets designed to increase therapeutic effectiveness while improving the patient experience."
+    text: "Vascarta is a clinical-stage pharmaceutical company built on three core assets focused in the hematology, rheumatology, and oncology space."
     actions:
       - { label: "Explore Our Research", href: "/clinical-research/" }
       - { label: "Partner With Us", href: "/partnering/#partner-with-us" }
