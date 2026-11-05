@@ -241,6 +241,17 @@ Focus: Transfusion medicine – RBC stabilization, blood storage, traumatic brai
 
 <div class="person">
 
+<div class="person__placeholder" aria-hidden="true">LM</div>
+
+<div class="person__body">
+
+### Lucia Mokres – GxP Compliance
+
+</div>
+</div>
+
+<div class="person">
+
 ![Paul Sklar](../images/2024/12/Paul-Sklar.jpg)
 
 <div class="person__body">

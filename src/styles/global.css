@@ -887,6 +887,18 @@ img {
 	object-position: top;
 	border-radius: var(--radius);
 }
+/* Initials tile until a headshot arrives */
+.person__placeholder {
+	display: grid;
+	place-items: center;
+	width: 9rem;
+	aspect-ratio: 1;
+	border-radius: var(--radius);
+	background: var(--line);
+	color: var(--teal-dark);
+	font-size: 2.5rem;
+	font-weight: 600;
+}
 .person p {
 	margin: 0 0 0.75rem;
 }
