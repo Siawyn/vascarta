@@ -156,7 +156,7 @@ Current drugs used for OA are generic with varying degrees of effectiveness
 
 \*Currently in clinical development
 
-## Glioblastoma and Pancreatic Cancer Financial Opportunity Overview
+## Glioblastoma and Pancreatic Cancer Opportunity Overview
 
 There is a substantial unmet need given the relative 5-year survivability of Glioblastoma is only around 5% and the 5-year survivability of Pancreatic Cancer is only 13%. As an example of the value from anti-cancer technology using novel means to overcome tumor defenses which is offered via the Vascarta-CUNY anti-cancer linker technology, Merck acquired a Yale-developed anti-cancer technology platform for $30 million upfront, plus the potential for up to $1.3 billion in milestone payments.
 
