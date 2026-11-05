@@ -31,7 +31,7 @@ Vascarta seeks strategic commercial partners to help develop and commercialize i
 
 **Asset #2** - Our Lead Drug Candidate Vasceptor® (VAS-101) harnesses the known anti-inflammatory efficacy of curcumin through patented transdermal delivery (Vasporta™) overcoming limited bioavailability and suboptimal effectiveness of oral dosing.
 
--   Vasceptor® (VAS-101) is being clinically studied for its potential to enable significant advances in the treatment of Sickle Cell Disease and Osteoarthritis. Both of these are indications with large commercial potential and substantial unmet medical needs. Phase 1 clinical trials for Sickle Cell Disease and Osteoarthritis were initiated 1Q2025 and expected to complete by 4Q2025.
+-   Vasceptor® (VAS-101) is being clinically studied for its potential to enable significant advances in the treatment of Sickle Cell Disease and Osteoarthritis. Both of these are indications with large commercial potential. Phase 1b clinical trials for Sickle Cell Disease and Osteoarthritis were completed in 2025.
 -   Moreover, Vasceptor® has demonstrated promising pre-clinical efficacy in several additional health conditions including Red Blood Cell Preservation & Storage, Hypertension/High blood pressure, and Inflammaging.
 
 **Asset #3** - Exclusive license rights to a novel method for making existing cancer therapies safer and more effective through unique and complementary mechanisms of action via new and unique linker chemistry.
