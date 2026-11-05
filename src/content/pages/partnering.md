@@ -96,12 +96,8 @@ As described below, Sickle Cell Disease has suboptimal approved therapies with u
 -   **Global SCD Market:** Estimated to garner around USD $50.45 billion by 2032 and is expanding at a healthy CAGR of 35.1% from 2023 to 2032
 -   BioPharma is heavily invested in SCD R&D
 -   High reimbursement for sickle cell therapies has been established in the USA & EU
--   **\*Net price target per patient for Vasceptor®**
-    -   $36,000 annually in the U.S.
-    -   $23,400 annually in the E.U.
--   **\*10% market share US & EU = $500,400,000 in net sales**
+-   Commercial projections on file
 -   EX-US (other than EU) not included in Vascarta® financial model
--   Global revenue opportunity in the billions
 
 \* Vascarta Internal comprehensive financial model available for review
 
