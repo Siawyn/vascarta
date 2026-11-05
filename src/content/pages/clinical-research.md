@@ -26,8 +26,8 @@ Vascarta is currently clinically focused on two conditions representing unmet me
 <tr><th>Research</th><th>IND enabling</th><th>Phase I</th><th>Phase II</th><th>Phase III</th></tr>
 </thead>
 <tbody>
-<tr><td>Vasceptor® (VAS-101)</td><td>Osteoarthritis</td><td class="is-done"></td><td class="is-done"></td><td class="is-done"><a href="https://www.prnewswire.com/news-releases/vascarta-announces-positive-clinical-trial-results-for-topicaltransdermal-curcumin-gel-vas-101-in-knee-osteoarthritis-302731447.html">CSR</a></td><td></td><td></td></tr>
-<tr><td>Vasceptor® (VAS-101)</td><td>Sickle Cell Disease</td><td class="is-done"></td><td class="is-done"></td><td class="is-done"><a href="https://www.prnewswire.com/news-releases/vascarta-announces-phase-i-results-of-vas-101-administered-sublingually-in-sickle-cell-disease-patients-302809748.html">CSR</a></td><td></td><td></td></tr>
+<tr><td>Vasceptor® (VAS-101)</td><td>Osteoarthritis</td><td class="is-done"></td><td class="is-done"></td><td class="is-done"><a href="https://www.prnewswire.com/news-releases/vascarta-announces-positive-clinical-trial-results-for-topicaltransdermal-curcumin-gel-vas-101-in-knee-osteoarthritis-302731447.html">Press Release</a></td><td></td><td></td></tr>
+<tr><td>Vasceptor® (VAS-101)</td><td>Sickle Cell Disease</td><td class="is-done"></td><td class="is-done"></td><td class="is-done"><a href="https://www.prnewswire.com/news-releases/vascarta-announces-phase-i-results-of-vas-101-administered-sublingually-in-sickle-cell-disease-patients-302809748.html">Press Release</a></td><td></td><td></td></tr>
 </tbody>
 </table>
 </div>
