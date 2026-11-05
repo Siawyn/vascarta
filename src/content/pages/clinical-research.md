@@ -78,4 +78,3 @@ Vascarta is currently clinically focused on two conditions representing unmet me
 -   Enhances nitric oxide production in the vasculature.
 -   Does not alter hemoglobin oxygen binding properties.
 -   Curcumin is FDA recognized as a Generally Recognized As Safe (GRAS) ingredient.
--   Safe and easy to use for patients of all ages.
