@@ -29,7 +29,7 @@ Vascarta seeks strategic commercial partners to help develop and commercialize i
 
 -   The Vasporta™ technology has directly led to our lead product candidate Vasceptor® (VAS-101) which delivers curcumin transdermally and transmucosally.  Moreover, Vascarta already has successfully applied the Vasporta™ technology to other compounds beyond the curcumin used in Vasceptor®.
 
-**Asset #2** - Our Lead Product Candidate Vasceptor® (VAS-101) harnesses the proven anti-inflammatory efficacy of curcumin through patented transdermal delivery which overcomes the limited bioavailability and suboptimal effectiveness of oral dosing.
+**Asset #2** - Our Lead Product Candidate Vasceptor® (VAS-101) harnesses the known anti-inflammatory efficacy of curcumin through patented transdermal delivery (Vasporta™) overcoming the limited bioavailability and suboptimal effectiveness of oral dosing.
 
 -   Vasceptor® (VAS-101) is being clinically studied for its potential to enable significant advances in the treatment of Sickle Cell Disease and Osteoarthritis. Both of these are indications with large commercial potential and substantial unmet medical needs. Phase 1 clinical trials for Sickle Cell Disease and Osteoarthritis were initiated 1Q2025 and expected to complete by 4Q2025.
 -   Moreover, Vasceptor® has demonstrated promising pre-clinical efficacy in several additional health conditions including Red Blood Cell Preservation & Storage, Hypertension/High blood pressure, and Inflammaging.
