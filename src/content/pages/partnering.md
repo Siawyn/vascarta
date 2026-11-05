@@ -133,7 +133,7 @@ As described in the slides below, there are many Osteoarthritis sufferers, but c
     -   Kidney problems and allergic reactions
     -   Dangerous drugs for elderly patients
 
-## Vasceptor® Represents A Potential Solution for OA Patients
+## Vasceptor® Is A Potential Solution for OA Patients
 
 -   Highly effective anti-inflammatory & anti-pain effects
 -   Fast acting
