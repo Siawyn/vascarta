@@ -14,7 +14,7 @@ toc:
   - { label: "Chemotherapy Side Effects", href: "#chemotherapy-induced-neurological-side-effects" }
 ---
 
-Vascarta is clinically focused on two (2) conditions with great unmet medical need, **Sickle Cell Disease** and **Osteoarthritis in the elderly intolerant to NSAIDs.** Vascarta and our research collaborators have also conducted and published pre-clinical research showing the therapeutic potential of its versatile Vasporta™ drug delivery platform and anti-cancer linker “STO” technologies (i.e., [glioblastoma; pancreatic cancer](https://www.prnewswire.com/news-releases/vascarta-and-cuny-report-preclinical-breakthrough-in-glioblastoma-treatment-302608991.html?tc=eml_cleartime)). Refer to the Media page for a chronological listing of publications.
+Vascarta is currently clinically focused on two conditions representing unmet medical needs: **Sickle Cell Disease** and **Osteoarthritis in the elderly intolerant to NSAIDs**. Vascarta and our research collaborators have also published pre-clinical research showing the therapeutic potential of its versatile Vasporta™ drug delivery platform and anti-cancer linker “STO” technologies (i.e., [glioblastoma; pancreatic cancer](https://www.prnewswire.com/news-releases/vascarta-and-cuny-report-preclinical-breakthrough-in-glioblastoma-treatment-302608991.html?tc=eml_cleartime)). Refer to the Media page for a chronological listing of publications.
 
 ## Sickle Cell Disease
 

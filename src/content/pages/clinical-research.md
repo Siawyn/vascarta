@@ -15,7 +15,7 @@ toc:
   - { label: "Sickle Cell Disease", href: "#sickle-cell-disease" }
 ---
 
-Vascarta is currently clinically focused on two conditions representing unmet medical needs: Sickle Cell Disease and Osteoarthritis. The following table shows the development stage for these two programs.
+Vascarta is currently clinically focused on two conditions representing unmet medical needs: Sickle Cell Disease and Osteoarthritis in the elderly intolerant to NSAIDs. The following table shows the development stage for these two programs.
 
 ## VASCARTA CLINICAL DEVELOPMENT STATUS BY HEALTH CONDITION
 
