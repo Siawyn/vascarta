@@ -139,9 +139,6 @@ As described in the slides below, there are many Osteoarthritis sufferers, but c
 -   Fast acting
 -   Convenient dosing
 -   Favorable safety
-    -   NO addiction
-    -   NO cardiovascular, kidney, liver, or GI side effects
-    -   Only known “side effect” is yellow color where product is applied
 
 ## Market Opportunity - Osteoarthritis
 
