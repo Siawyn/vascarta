@@ -162,5 +162,5 @@ There is a substantial unmet need given the relative 5-year survivability of Gli
 
 [https://ventures.yale.edu/news/yale-spinout-modifi-biosciences-acquired-merck](https://ventures.yale.edu/news/yale-spinout-modifi-biosciences-acquired-merck)
 
-Conservative annual net sales projections for commercialization of the Vascarta anti-cancer linking technology are $300 million for Glioblastoma and over $400 million for Pancreatic Cancer.
+Commercial projections on file.
 
