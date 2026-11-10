@@ -67,21 +67,6 @@ Dr. Joel M. Friedman is a research scientist and professor at the Albert Einstei
 
 <div class="person">
 
-![Richard Serbin](../images/2026/06/Richard-Serbin-Headshot.jpg)
-
-<div class="person__body">
-
-### Richard Serbin
-
-<p class="person__role">Chief Strategy Officer</p>
-
-Richard Serbin is an attorney and pharmacist. He has worked in the pharmaceutical industry for over 50 years, including leadership roles at Schering-Plough, Revlon Healthcare, and at Johnson & Johnson, as FDA Counsel and subsequently as VP of Corporate Development.
-
-</div>
-</div>
-
-<div class="person">
-
 ![Travis Gering, JD](../images/2024/12/Travis-Gering-JD.jpg)
 
 <div class="person__body">
@@ -91,6 +76,34 @@ Richard Serbin is an attorney and pharmacist. He has worked in the pharmaceutica
 <p class="person__role">Executive Vice President</p>
 
 Travis L. Gering is an international corporate and securities lawyer with over 30 years of experience. Travis has advised institutional clients worldwide. He has served as legal counsel in respect of a broad range of corporate, regulatory and business matters.
+
+</div>
+</div>
+
+<div class="person">
+
+<div class="person__placeholder" aria-hidden="true">BA</div>
+
+<div class="person__body">
+
+### Batel Abikzer
+
+<p class="person__role">Chief Development Officer</p>
+
+</div>
+</div>
+
+<div class="person">
+
+![Richard Serbin](../images/2026/06/Richard-Serbin-Headshot.jpg)
+
+<div class="person__body">
+
+### Richard Serbin
+
+<p class="person__role">Chief Strategy Officer</p>
+
+Richard Serbin is an attorney and pharmacist. He has worked in the pharmaceutical industry for over 50 years, including leadership roles at Schering-Plough, Revlon Healthcare, and at Johnson & Johnson, as FDA Counsel and subsequently as VP of Corporate Development.
 
 </div>
 </div>
@@ -241,11 +254,13 @@ Focus: Transfusion medicine – RBC stabilization, blood storage, traumatic brai
 
 <div class="person">
 
-<div class="person__placeholder" aria-hidden="true">LM</div>
+![Lucia Mokres](../images/2026/11/lucia-mokres.jpg)
 
 <div class="person__body">
 
 ### Lucia Mokres – GxP Compliance
+
+20 years of experience across devices and drugs. Former C-level operator now consulting in clinical, regulatory, quality, and business operations. Founder of Araneae Consulting.
 
 </div>
 </div>
