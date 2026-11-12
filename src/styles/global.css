@@ -1213,16 +1213,27 @@ img {
 }
 .site-notice p {
 	margin-block: 0;
+	max-width: 62rem;
+	text-align: center;
 }
-.site-footer__legal-links {
-	grid-auto-flow: column;
-	gap: 0.5rem 1.25rem;
+/* Legal links in one row, split by thin dividers (borders, so screen readers don't read a "|") */
+.site-footer .site-footer__legal-links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.35rem 0;
 }
-@media (max-width: 480px) {
-	.site-footer__legal-links {
-		grid-auto-flow: row;
-		grid-template-columns: 1fr 1fr;
-	}
+.site-footer__legal-links li {
+	padding-inline: 0.75rem;
+	line-height: 1.2;
+}
+.site-footer__legal-links li:first-child {
+	padding-left: 0;
+}
+.site-footer__legal-links li:last-child {
+	padding-right: 0;
+}
+.site-footer__legal-links li + li {
+	border-left: 1px solid rgb(255 255 255 / 0.4);
 }
 .site-footer__social {
 	display: inline-flex;
