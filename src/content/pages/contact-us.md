@@ -16,7 +16,7 @@ We welcome inquiries related to partnerships, scientific collaboration, media, a
 <div class="contact-cards">
 <div class="contact-card">
 
-### For Partnering
+## For Partnering
 
 **Dr. Richard Prince**<br>
 Chairman, CEO & President
@@ -26,7 +26,7 @@ Chairman, CEO & President
 </div>
 <div class="contact-card">
 
-### For Media Inquiries
+## For Media Inquiries
 
 **David Hymson**<br>
 Communications

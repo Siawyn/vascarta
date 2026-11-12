@@ -69,6 +69,18 @@ const artVariant = { About: 'a', Science: 'b', Partnering: 'c', News: 'd', Compa
 				link.target = '_blank';
 				link.rel = 'noopener';
 			}
+
+			// Wide tables scroll sideways on narrow screens; make those reachable by
+			// keyboard so they can be scrolled with the arrow keys (WCAG 2.1.1).
+			const tables = document.querySelectorAll<HTMLTableElement>('.prose table');
+			const markScrollable = () => {
+				for (const table of tables) {
+					if (table.scrollWidth > table.clientWidth) table.tabIndex = 0;
+					else table.removeAttribute('tabindex');
+				}
+			};
+			markScrollable();
+			addEventListener('resize', markScrollable);
 		</script>
 	</body>
 </html>

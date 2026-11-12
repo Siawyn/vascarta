@@ -3,7 +3,7 @@
 	--navy: #172a54;
 	--navy-dark: #0f1e3e;
 	--teal: #1ccabd;
-	--teal-dark: #0b8a81;
+	--teal-dark: #0a7c74; /* darkened from #0b8a81 to meet WCAG AA 4.5:1 on white and --surface */
 	--blue: #09a7ef; /* logo blue */
 	--ink: #1d2433;
 	--muted: #5b6475;
@@ -976,7 +976,8 @@ img {
 	border-radius: var(--radius);
 	box-shadow: var(--shadow);
 }
-.contact-card h3 {
+.contact-card h2 {
+	font-size: 1.35rem; /* h2 for heading order; sized like the h3 it replaced */
 	margin-top: 0;
 }
 .contact-card p:last-child {
@@ -1027,12 +1028,24 @@ img {
 	gap: 1.25rem;
 	grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
 }
+.contact-form__field {
+	display: grid;
+	gap: 0.35rem;
+	font-size: 0.92rem;
+	font-weight: 600;
+	color: var(--ink);
+}
+.contact-form__required {
+	margin: 0;
+	font-size: 0.9rem;
+	color: var(--muted);
+}
 .contact-form input,
 .contact-form select,
 .contact-form textarea {
 	width: 100%;
 	padding: 0.7rem 0.85rem;
-	border: 1px solid #c5cdd9;
+	border: 1px solid #7d8799; /* 3.6:1 on white (WCAG 1.4.11) */
 	border-radius: 6px;
 	background: #fff;
 	color: var(--ink);
@@ -1053,7 +1066,7 @@ img {
 .contact-form input:focus-visible,
 .contact-form select:focus-visible,
 .contact-form textarea:focus-visible {
-	outline: 2px solid var(--teal);
+	outline: 2px solid var(--teal-dark);
 	outline-offset: 1px;
 	border-color: var(--teal-dark);
 }
@@ -1168,6 +1181,26 @@ img {
 	display: grid;
 	gap: 0.5rem;
 }
+/* Investigational-product notice (src/data/legal.ts) above the footer columns */
+.site-notice {
+	border-bottom: 1px solid rgb(255 255 255 / 0.15);
+	padding-block: 1.25rem;
+	font-size: 0.9rem;
+	color: #fff;
+}
+.site-notice p {
+	margin-block: 0;
+}
+.site-footer__legal-links {
+	grid-auto-flow: column;
+	gap: 0.5rem 1.25rem;
+}
+@media (max-width: 480px) {
+	.site-footer__legal-links {
+		grid-auto-flow: row;
+		grid-template-columns: 1fr 1fr;
+	}
+}
 .site-footer__social {
 	display: inline-flex;
 	align-items: center;
@@ -1195,6 +1228,10 @@ img {
 }
 .site-footer__legal p + p {
 	margin-top: 0.25rem;
+}
+/* Link inside a sentence: underline so it isn't told apart by colour alone */
+.site-footer__legal p:first-child a {
+	text-decoration: underline;
 }
 /* Designer credit: fades up on hover, no other effects */
 .site-footer a.site-footer__credit {
@@ -1227,4 +1264,171 @@ img {
 .back-to-top:hover {
 	background: var(--navy);
 	color: #fff;
+}
+
+/* ---------- Patient instruction sheet ---------- */
+.callout {
+	padding: 1rem 1.25rem;
+	border-left: 4px solid var(--blue);
+	background: var(--surface);
+}
+.split--figure {
+	align-items: start;
+}
+@media (min-width: 760px) {
+	.split--figure {
+		grid-template-columns: 3fr 2fr;
+	}
+}
+.split--figure > p:has(> img) {
+	margin: 0;
+	justify-self: center;
+}
+.split--figure > p > img {
+	max-height: 22rem;
+	width: auto;
+}
+.figure-pair {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 1rem;
+}
+.figure-pair figure {
+	margin: 0;
+}
+.figure-pair img {
+	margin: 0;
+	width: 100%;
+	height: auto;
+}
+.figure-pair figcaption {
+	margin-top: 0.4rem;
+	font-size: 0.9rem;
+	color: var(--muted);
+}
+.fine-print {
+	font-size: 0.9rem;
+	font-weight: 600;
+	padding: 0.75rem 1rem;
+	border: 1px solid var(--line);
+	border-radius: var(--radius);
+}
+.dose-grid {
+	display: grid;
+	gap: 0 2rem;
+}
+.dose-grid h3 {
+	margin: 1.25rem 0 0.25rem;
+}
+.dose-grid ul {
+	margin-block: 0;
+}
+@media (min-width: 640px) {
+	.dose-grid {
+		grid-template-columns: max-content 1fr;
+	}
+	.dose-grid h3 {
+		margin-top: 1rem;
+	}
+	.dose-grid ul {
+		margin-top: 1rem;
+	}
+}
+.info-panel {
+	margin-top: 3rem;
+	padding: 0.25rem 1.5rem 1rem;
+	border-radius: var(--radius);
+	background: var(--surface);
+}
+.info-panel h2 {
+	margin-top: 1.5rem;
+	font-size: 1.35rem;
+}
+.print-button {
+	margin-bottom: 2rem;
+}
+
+/* ---------- Print ---------- */
+@media print {
+	.site-header,
+	.site-footer__grid,
+	.site-footer__legal,
+	.back-to-top,
+	.skip-link,
+	.jump-links,
+	.print-button,
+	.no-print,
+	.video,
+	.cta-band,
+	.contact-form {
+		display: none !important;
+	}
+	body {
+		font-size: 11pt;
+		color: #000;
+		background: #fff;
+	}
+	/* The investigational notice still prints, as plain text under the content */
+	.site-footer {
+		background: none;
+		color: #000;
+	}
+	.site-notice {
+		margin-top: 2rem;
+		padding: 0.75rem 0 0;
+		border-top: 1px solid #000;
+		border-bottom: 0;
+		color: #000;
+		break-inside: avoid;
+	}
+	.page-title {
+		padding: 0 0 1rem;
+		background: none !important;
+		color: #000;
+	}
+	.page-title h1 {
+		color: #000;
+	}
+	.page-title .eyebrow {
+		display: none;
+	}
+	.prose {
+		max-width: none;
+	}
+	.prose h2,
+	.prose h3 {
+		break-after: avoid;
+	}
+	.prose h2 {
+		margin-top: 1.75rem;
+	}
+	.info-panel {
+		margin-top: 1.5rem;
+	}
+	.info-panel,
+	.fine-print,
+	figure,
+	li {
+		break-inside: avoid;
+	}
+	.prose a[href^='http']::after,
+	.prose a[href^='mailto']::after {
+		content: '';
+	}
+	.split--figure > p > img {
+		max-height: 12rem;
+	}
+	.figure-pair {
+		max-width: 26rem;
+	}
+}
+.contact-form__note {
+	margin: 1rem 0 0;
+	font-size: 0.9rem;
+	color: var(--muted);
+}
+/* Patents: table titles are h2 for heading order, sized like the h3s they replaced */
+.prose--patents h2 {
+	font-size: 1.35rem;
+	margin: 2rem 0 0.6rem;
 }

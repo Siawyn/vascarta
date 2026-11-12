@@ -26,7 +26,7 @@ We also have exclusive license rights to a novel method for making existing canc
 
 See Issued Patents (Table 1) and Pending Patents (Table 2) below.
 
-### Table 1: Issued Patents
+## Table 1: Issued Patents
 
 | Patent Number | Date Issued | Description |
 | --- | --- | --- |
@@ -48,7 +48,7 @@ See Issued Patents (Table 1) and Pending Patents (Table 2) below.
 | Australia 2025200403 | May 28, 2026 | Compositions for blood storage and transfusions |
 | Korea 10-30007473 | Aug 18, 2026 | Compositions for blood storage and transfusions |
 
-### Table 2: Pending Patents
+## Table 2: Pending Patents
 
 | Patent no. | Date Filed | Description |
 | --- | --- | --- |
