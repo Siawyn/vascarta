@@ -1226,6 +1226,11 @@ img {
 	padding-inline: 0.75rem;
 	line-height: 1.2;
 }
+/* 24px tap height when the row wraps on phones (WCAG 2.5.8) */
+.site-footer__legal-links a {
+	display: inline-block;
+	padding-block: 0.2rem;
+}
 .site-footer__legal-links li:first-child {
 	padding-left: 0;
 }
