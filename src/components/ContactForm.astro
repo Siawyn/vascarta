@@ -15,32 +15,32 @@ const topics = ['Partnering', 'Scientific collaboration', 'Media', 'Corporate de
 <section class="contact-form" id="contact-form" aria-labelledby="contact-form-heading">
 	<h2 id="contact-form-heading">Send a Message</h2>
 	<form method="post" action="/api/contact" novalidate>
-		<!-- Visible labels (WCAG 3.3.2); the asterisk is explained by the note above the fields. -->
-		<p class="contact-form__required">Fields marked <span aria-hidden="true">*</span> are required.</p>
+		<!--
+			Floating labels: each label sits inside its field like a placeholder and moves
+			to the top edge once the field has focus or text, so it never disappears
+			(WCAG 3.3.2). placeholder=" " is only there so CSS can tell when a field is empty.
+		-->
 		<div class="contact-form__grid">
-			<label class="contact-form__field">
-				<span>Name <span aria-hidden="true">*</span></span>
-				<input name="name" autocomplete="name" required maxlength="200" />
+			<label class="float-field">
+				<input name="name" placeholder=" " autocomplete="name" required maxlength="200" />
+				<span>Name *</span>
 			</label>
-			<label class="contact-form__field">
-				<span>Email <span aria-hidden="true">*</span></span>
-				<input name="email" type="email" autocomplete="email" required maxlength="254" />
+			<label class="float-field">
+				<input name="email" type="email" placeholder=" " autocomplete="email" required maxlength="254" />
+				<span>Email *</span>
 			</label>
-			<label class="contact-form__field">
+			<label class="float-field">
+				<input name="phone" type="tel" placeholder=" " autocomplete="tel" maxlength="40" />
 				<span>Phone</span>
-				<input name="phone" type="tel" autocomplete="tel" maxlength="40" />
 			</label>
-			<label class="contact-form__field">
-				<span>Topic</span>
-				<select name="topic">
-					<option value="" selected>Choose a topic</option>
-					{topics.map((topic) => <option>{topic}</option>)}
-				</select>
-			</label>
+			<select name="topic" aria-label="Topic">
+				<option value="" selected>Topic</option>
+				{topics.map((topic) => <option>{topic}</option>)}
+			</select>
 		</div>
-		<label class="contact-form__field">
-			<span>Message <span aria-hidden="true">*</span></span>
-			<textarea name="message" rows="6" required maxlength="5000"></textarea>
+		<label class="float-field">
+			<textarea name="message" placeholder=" " rows="6" required maxlength="5000"></textarea>
+			<span>Message *</span>
 		</label>
 		<!-- Honeypot: hidden from people, filled in by bots -->
 		<label class="contact-form__trap" aria-hidden="true">

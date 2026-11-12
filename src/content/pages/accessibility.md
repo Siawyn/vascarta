@@ -22,6 +22,7 @@ We aim for this website to conform to the [Web Content Accessibility Guidelines 
 -   Given images text alternatives, and labelled every form field.
 -   Checked text and button colors for sufficient contrast.
 -   Published the Vasceptor® Patient Instruction Sheet as a web page that can be read by assistive technology, resized and printed, in place of a PDF.
+-   Provided a full transcript of the Directions for Use video on the same page.
 -   Reviewed the site against WCAG 2.1 Level AA, using automated testing and manual checks, before launch.
 
 ## Known Limitations
