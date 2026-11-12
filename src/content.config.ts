@@ -47,6 +47,8 @@ const pages = defineCollection({
 		cta: cta.optional(),
 		/** Show the contact form (src/components/ContactForm.astro) after the content. */
 		contactForm: z.boolean().optional(),
+		/** Show a "Print this page" button above the content (for handouts). */
+		print: z.boolean().optional(),
 	}),
 });
 

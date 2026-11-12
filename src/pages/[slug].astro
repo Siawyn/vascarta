@@ -12,7 +12,7 @@ export const getStaticPaths = (async () => {
 }) satisfies GetStaticPaths;
 
 const { entry } = Astro.props;
-const { toc, cta, contactForm, slug } = entry.data;
+const { toc, cta, contactForm, print, slug } = entry.data;
 const { Content, headings } = await render(entry);
 
 // Fail the build if a jump link points at a heading that has been renamed.
@@ -39,6 +39,13 @@ for (const link of toc ?? []) {
 							))}
 						</ul>
 					</nav>
+				)
+			}
+			{
+				print && (
+					<button type="button" class="button button--ghost print-button" onclick="window.print()">
+						Print this page
+					</button>
 				)
 			}
 			<Content />

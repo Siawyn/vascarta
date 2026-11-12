@@ -20,7 +20,7 @@ Vascarta's transdermal curcumin gel is a groundbreaking solution designed to add
 
 This patented gel contains three powerful curcuminoids, each with unique therapeutic properties, and is available exclusively by prescription from licensed U.S. physicians. Its simple application and proven efficacy make it a preferred choice for patients seeking relief from discomfort.
 
-[Vasceptor® Patient Instruction Sheet](/docs/vasceptor-patient-instruction-sheet_2-2024.pdf)
+[Vasceptor® Patient Instruction Sheet](/patient-instruction-sheet/) (printable)
 
 <p class="eyebrow">Step by Step</p>
 
