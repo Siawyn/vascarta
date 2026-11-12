@@ -15,17 +15,33 @@ const topics = ['Partnering', 'Scientific collaboration', 'Media', 'Corporate de
 <section class="contact-form" id="contact-form" aria-labelledby="contact-form-heading">
 	<h2 id="contact-form-heading">Send a Message</h2>
 	<form method="post" action="/api/contact" novalidate>
-		<!-- Placeholders instead of visible labels; aria-label keeps each field named for screen readers. -->
+		<!-- Visible labels (WCAG 3.3.2); the asterisk is explained by the note above the fields. -->
+		<p class="contact-form__required">Fields marked <span aria-hidden="true">*</span> are required.</p>
 		<div class="contact-form__grid">
-			<input name="name" aria-label="Name" placeholder="Name *" autocomplete="name" required maxlength="200" />
-			<input name="email" type="email" aria-label="Email" placeholder="Email *" autocomplete="email" required maxlength="254" />
-			<input name="phone" type="tel" aria-label="Phone" placeholder="Phone" autocomplete="tel" maxlength="40" />
-			<select name="topic" aria-label="Topic">
-				<option value="" selected disabled>Topic</option>
-				{topics.map((topic) => <option>{topic}</option>)}
-			</select>
+			<label class="contact-form__field">
+				<span>Name <span aria-hidden="true">*</span></span>
+				<input name="name" autocomplete="name" required maxlength="200" />
+			</label>
+			<label class="contact-form__field">
+				<span>Email <span aria-hidden="true">*</span></span>
+				<input name="email" type="email" autocomplete="email" required maxlength="254" />
+			</label>
+			<label class="contact-form__field">
+				<span>Phone</span>
+				<input name="phone" type="tel" autocomplete="tel" maxlength="40" />
+			</label>
+			<label class="contact-form__field">
+				<span>Topic</span>
+				<select name="topic">
+					<option value="" selected>Choose a topic</option>
+					{topics.map((topic) => <option>{topic}</option>)}
+				</select>
+			</label>
 		</div>
-		<textarea name="message" aria-label="Message" placeholder="Message *" rows="6" required maxlength="5000"></textarea>
+		<label class="contact-form__field">
+			<span>Message <span aria-hidden="true">*</span></span>
+			<textarea name="message" rows="6" required maxlength="5000"></textarea>
+		</label>
 		<!-- Honeypot: hidden from people, filled in by bots -->
 		<label class="contact-form__trap" aria-hidden="true">
 			Website <input name="website" tabindex="-1" autocomplete="off" />
@@ -33,6 +49,7 @@ const topics = ['Partnering', 'Scientific collaboration', 'Media', 'Corporate de
 		<div class="cf-turnstile" data-sitekey={TURNSTILE_SITE_KEY}></div>
 		<p class="contact-form__status" role="status" aria-live="polite" hidden></p>
 		<button type="submit" class="button">Send Message</button>
+		<p class="contact-form__note">Read our <a href="/privacy-policy/">Privacy Policy</a> to see how we handle the details you send.</p>
 	</form>
 </section>
 

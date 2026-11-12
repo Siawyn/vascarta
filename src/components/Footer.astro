@@ -3,11 +3,15 @@ import { Image } from 'astro:assets';
 import logo from '../assets/brand/logo-footer.png';
 import nominee from '../assets/brand/prix-galien-nominee-2026.png';
 import { footerNav, contact } from '../data/navigation';
+import { siteNotice, legalLinks } from '../data/legal';
 
 const year = new Date().getFullYear();
 ---
 
 <footer class="site-footer">
+	<div class="site-notice">
+		<p class="container">{siteNotice}</p>
+	</div>
 	<div class="container site-footer__grid">
 		<div class="site-footer__brand">
 			<Image src={logo} alt="Vascarta" width={110} densities={[1, 2]} />
@@ -62,7 +66,17 @@ const year = new Date().getFullYear();
 				<p>© {year} <a href="/">Vascarta Inc.</a> All rights reserved.</p>
 				<p><a href="https://insomniagraphix.com" class="site-footer__credit" rel="noopener">Powered by Insomnia Graphix</a></p>
 			</div>
-			<a href="/disclaimer/">Disclaimer</a>
+			<nav aria-label="Legal">
+				<ul class="site-footer__legal-links">
+					{
+						legalLinks.map((link) => (
+							<li>
+								<a href={link.href}>{link.label}</a>
+							</li>
+						))
+					}
+				</ul>
+			</nav>
 		</div>
 	</div>
 </footer>
