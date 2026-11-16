@@ -1204,6 +1204,10 @@ img {
 	display: grid;
 	gap: 0.5rem;
 }
+.site-footer__address {
+	font-style: normal;
+	line-height: 1.5;
+}
 /* Investigational-product notice (src/data/legal.ts) above the footer columns */
 .site-notice {
 	border-bottom: 1px solid rgb(255 255 255 / 0.15);

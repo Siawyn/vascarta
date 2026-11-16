@@ -80,4 +80,4 @@ If you have questions about these terms, contact us:
 
 -   Email: [rprince@vascarta.com](mailto:rprince@vascarta.com)
 -   Phone: [201-572-2484](tel:+12015722484)
--   Mail: Vascarta Inc., [business address]
+-   Mail: Vascarta Inc., 4 Chatham Road, 2nd Floor, Summit, NJ 07901

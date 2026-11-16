@@ -28,6 +28,7 @@ We aim for this website to conform to the [Web Content Accessibility Guidelines 
 ## Known Limitations
 
 -   **Scientific publications and posters** linked from the News and Science pages are PDF files prepared by journals, conferences and research partners. Some may not be fully accessible. If you need one in another format, please contact us.
+-   **The Directions for Use video** was produced by Town and Country Compounding Pharmacy and does not yet have captions. A full transcript is on the same page.
 -   **Content from other providers**, such as the embedded YouTube video player and the Cloudflare spam check on the contact form, is supplied by those companies, and we cannot fully control how accessible it is.
 
 ## Feedback and Help
@@ -36,6 +37,7 @@ If you have trouble using any part of this website, or need information in a dif
 
 -   Email: [rprince@vascarta.com](mailto:rprince@vascarta.com)
 -   Phone: [201-572-2484](tel:+12015722484)
+-   Mail: Vascarta Inc., 4 Chatham Road, 2nd Floor, Summit, NJ 07901
 -   [Contact form](/contact-us/)
 
 This statement was last reviewed on November 12, 2026.

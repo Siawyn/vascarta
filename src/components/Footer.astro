@@ -46,6 +46,7 @@ const year = new Date().getFullYear();
 				<li><a href={`tel:+1${contact.phone.replace(/-/g, '')}`}>{contact.phone}</a></li>
 				<li><a href={`mailto:${contact.email}`}>{contact.email}</a></li>
 				<li><a href="/contact-us/">Contact Us</a></li>
+				<li><address class="site-footer__address">{contact.address[0]}<br />{contact.address[1]}</address></li>
 				<li>
 					<a href={contact.linkedin} class="site-footer__social" rel="noopener" target="_blank">
 						<svg viewBox="0 0 24 24" aria-hidden="true"

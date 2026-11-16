@@ -59,6 +59,7 @@ export const contact = {
 	phone: '201-572-2484',
 	email: 'rprince@vascarta.com',
 	linkedin: 'https://www.linkedin.com/company/vascarta-inc',
+	address: ['4 Chatham Road, 2nd Floor', 'Summit, NJ 07901'],
 };
 
 /**
