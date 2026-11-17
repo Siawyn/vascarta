@@ -25,7 +25,7 @@ We do not use advertising cookies, and we do not use analytics or tracking tools
 
 ## Health Information
 
-This website is not intended for collecting health or medical information. Please do not send personal health information through the contact form. If you have a question about your own health or treatment, talk to your doctor. To report a side effect, use the contact details on the [Vasceptor® Patient Instruction Sheet](/patient-instruction-sheet/).
+This website is not intended for collecting health or medical information. Please do not send personal health information through the contact form. If you have a question about your own health or treatment, talk to your doctor.
 
 ## How We Use Information
 
@@ -44,8 +44,6 @@ We use a small number of trusted companies to run the website. They process info
 -   **Cloudflare** hosts the website and runs Turnstile, a spam check on the contact form that may collect technical information about your browser and device.
 -   **Postmark** delivers contact form messages to our team by email.
 -   **Microsoft** provides our company email service, where your messages are stored.
--   **YouTube** (Google) provides the video player on the Directions for Use page. The video uses YouTube’s privacy-enhanced mode, but YouTube may collect information when you play it, under [Google’s Privacy Policy](https://policies.google.com/privacy).
-
 We may also disclose information if required by law, to protect our rights or the safety of others, or as part of a merger, acquisition or sale of assets.
 
 ## How Long We Keep Information

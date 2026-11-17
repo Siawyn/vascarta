@@ -21,15 +21,12 @@ We aim for this website to conform to the [Web Content Accessibility Guidelines 
 -   Structured every page with headings, landmarks and lists, so screen readers can navigate it.
 -   Given images text alternatives, and labelled every form field.
 -   Checked text and button colors for sufficient contrast.
--   Published the Vasceptor® Patient Instruction Sheet as a web page that can be read by assistive technology, resized and printed, in place of a PDF.
--   Provided a full transcript of the Directions for Use video on the same page.
 -   Reviewed the site against WCAG 2.1 Level AA, using automated testing and manual checks, before launch.
 
 ## Known Limitations
 
 -   **Scientific publications and posters** linked from the News and Science pages are PDF files prepared by journals, conferences and research partners. Some may not be fully accessible. If you need one in another format, please contact us.
--   **The Directions for Use video** was produced by Town and Country Compounding Pharmacy and does not yet have captions. A full transcript is on the same page.
--   **Content from other providers**, such as the embedded YouTube video player and the Cloudflare spam check on the contact form, is supplied by those companies, and we cannot fully control how accessible it is.
+-   **Content from other providers**, such as the Cloudflare spam check on the contact form, is supplied by those companies, and we cannot fully control how accessible it is.
 
 ## Feedback and Help
 

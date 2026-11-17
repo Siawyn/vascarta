@@ -49,8 +49,6 @@ export const footerNav: { heading: string; items: NavItem[] }[] = [
 			{ label: 'Pre-Clinical Research', href: '/pre-clinical-research/' },
 			{ label: 'Patents', href: '/patents/' },
 			{ label: 'FAQs', href: '/faqs/' },
-			// Only linked from here, so it must stay in the footer.
-			{ label: 'Directions for Use', href: '/directions-for-use/' },
 		],
 	},
 ];
@@ -64,7 +62,7 @@ export const contact = {
 
 /**
  * Menu section a page belongs to, shown as the label above its title.
- * Footer-only pages (e.g. Directions for Use) fall back to their footer group.
+ * Footer-only pages fall back to their footer group.
  */
 export function sectionFor(path: string): string | undefined {
 	const matches = (item: NavItem) => item.href.split('#')[0] === path;
