@@ -46,7 +46,7 @@ In addition, Vascarta holds exclusive license rights to a novel method designed 
 | US 12,605,332 | Apr 21, 2026 | Transdermal Delivery Formulations |
 | US 12,611,431 | Apr 28, 2026 | Approach to Sustained Production and Delivery of Nitric Oxide and S-Nitrosothiols |
 | Australia 2025200403 | May 28, 2026 | Compositions for blood storage and transfusions |
-| Korea 10-30007473 | Aug 18, 2026 | Compositions for blood storage and transfusions |
+| Korea 10-3007473 | Aug 18, 2026 | Compositions for blood storage and transfusions |
 
 ## Table 2: Pending Patents
 
@@ -72,8 +72,6 @@ In addition, Vascarta holds exclusive license rights to a novel method designed 
 | U.S. 18/794,030 | Filed Aug. 5, 2024 | Transdermal Delivery Formulations |
 | U.S. 18/944,844 | Filed Nov. 12, 2024 | Transdermal Delivery Formulations |
 
-Anti-Cancer Linker Chemistry Patents Status
-
-Provisional patent was filed with the US patent office. It covers a proposed novel method of making existing cancer therapies safer and more effective via unique linker chemistry.
+Anti-Cancer Linker Chemistry Patents Status - Provisional patent was filed with the US patent office. It covers a proposed novel method of making existing cancer therapies safer and more effective via unique linker chemistry.
 
 [Contact Us](/contact-us/)
