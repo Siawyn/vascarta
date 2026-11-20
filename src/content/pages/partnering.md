@@ -30,12 +30,12 @@ Vascarta seeks strategic commercial partners to help develop and commercialize i
 -   The Vasporta™ technology has directly led to our lead product candidate Vasceptor® (VAS-101) which delivers curcumin transdermally and transmucosally.
 -   Vascarta already has applied the Vasporta™ technology to other compounds beyond the curcumin used in Vasceptor®.
 
-**Asset #2** - Our Lead Drug Candidate Vasceptor® (VAS-101) harnesses the anti-inflammatory efficacy of curcumin through patented transdermal delivery (Vasporta™) overcoming limited bioavailability and suboptimal effectiveness of oral dosing.
+**Asset #2** - Our Lead Drug Candidate Vasceptor® (VAS-101) is intended to harness the anti-inflammatory efficacy of curcumin through patented transdermal delivery (Vasporta™) overcoming limited bioavailability and suboptimal effectiveness of oral dosing.
 
 -   Vasceptor® (VAS-101) is being clinically studied for its potential to enable significant advances in the treatment of Sickle Cell Disease and Osteoarthritis. Both of these are indications with large commercial potential. Phase 1b clinical trials for Sickle Cell Disease and Osteoarthritis were completed in 2025.
--   Moreover, Vasceptor® has demonstrated promising pre-clinical efficacy in several additional health conditions including Red Blood Cell Preservation & Storage, Hypertension/High blood pressure, and Inflammaging.
+-   Moreover, Vasceptor® has demonstrated promising pre-clinical results in several additional health conditions including Red Blood Cell Preservation & Storage, and Inflammaging.
 
-**Asset #3** - Exclusive license rights to a novel method for making existing cancer therapies safer and more effective through unique and complementary mechanisms of action via unique linker chemistry.
+**Asset #3** - Exclusive license rights to a novel method for enhancing existing cancer therapies through unique and complementary mechanisms of action via unique linker chemistry.
 
 -   The “STO” technology already has yielded promising preclinical results in Glioblastoma and Pancreatic Cancer. The technology can also be applied to other solid forms of cancer.
 -   In addition, a pharmaceutical partner may use Vascarta’s Vasporta™ and anti-cancer linking technologies to simplify drug delivery, increase bioavailability of oral administered assets, improve drug efficacy, improve safety profile, and/or strengthen patent protection of its own molecules.
