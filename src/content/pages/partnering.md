@@ -37,8 +37,8 @@ Vascarta seeks strategic commercial partners to help develop and commercialize i
 
 **Asset #3** - Exclusive license rights to a novel method for enhancing existing cancer therapies through unique and complementary mechanisms of action via unique linker chemistry.
 
--   The “STO” technology already has yielded promising preclinical results in Glioblastoma and Pancreatic Cancer. The technology can also be applied to other solid forms of cancer.
--   In addition, a pharmaceutical partner may use Vascarta’s Vasporta™ and anti-cancer linking technologies to simplify drug delivery, increase bioavailability of oral administered assets, improve drug efficacy, improve safety profile, and/or strengthen patent protection of its own molecules.
+-   The “STO” novel technology has yielded promising preclinical results in Glioblastoma and Pancreatic Cancer. The technology also has the potential to be applied to other solid forms of cancer.
+-   In addition, a pharmaceutical partner has the potential to use Vascarta’s Vasporta™ and anti-cancer linking technologies to simplify drug delivery, increase bioavailability of oral administered assets, improve drug efficacy, improve safety profile, and/or strengthen patent protection of its own molecules.
 
 ## Market Research For Selected Indications
 
@@ -77,7 +77,7 @@ As described below, Sickle Cell Disease has suboptimal approved therapies with u
 
 ## Vasceptor® Represents A Potential Solution for SCD Patients
 
-**Vasceptor® addresses limitations of FDA-approved SCD therapies:**
+**Vasceptor® is intended to address limitations of FDA-approved SCD therapies:**
 
 -   Relieves pain
 -   Reduces systemic inflammation
