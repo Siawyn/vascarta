@@ -40,13 +40,13 @@ toc:
 -   Roughly 32.5 million U.S. adults have osteoarthritis, and about 500 million adults globally. Osteoarthritis is the leading cause of disability among U.S. adults.
 -   The medical needs of many osteoarthritis patients remain unsatisfied, particularly among those sensitive to the potential cardiovascular and gastrointestinal bleeding side effects of non-steroidal anti-inflammatory drugs (NSAIDs such as Ibuprofen), the liver and kidney toxicity concerns of acetaminophen, and/or the addiction and overdose concerns of opioids.
 
-### Rationale for using Vasceptor® to address Osteoarthritis –
+### Investigational Rationale for using Vasceptor® to address Osteoarthritis –
 
 -   Curcumin is an anti-inflammatory compound often used to treat pain-related conditions, including osteoarthritis (OA). In a recent meta-analysis, it was concluded that based on the results of 23 studies and 2175 patients with knee OA, compared to a placebo, the oral administration of curcumin reduced self-reported pain as measured by the visual analogue scale pain score, and Western Ontario and McMaster Universities Arthritis Index. Moreover, compared with NSAIDs, curcumin alone and curcumin + NSAIDs (OR = 0.23, 95% CI: 0.06 to 0.9) had a reduced incidence of adverse reactions.
     -   Efficacy and safety of curcumin therapy for knee osteoarthritis: A Bayesian network meta-analysis
         -   [https://pubmed.ncbi.nlm.nih.gov/38036015/](https://pubmed.ncbi.nlm.nih.gov/38036015/)
 -   Although effectiveness against OA has been seen with curcumin taken orally, the therapeutic benefits of oral curcumin are limited due to its poor bioavailability (e.g., poorly absorbed; rapidly excreted) providing a clear rationale to topically/transdermally test Vasceptor® against OA. For example, in an unpublished study, curcumin was not detected in blood or plasma after the oral ingestion of curcumin; however, it was detected in blood for up to 6 hours after the transdermal delivery of Vasceptor®.
--   Additional rationale for testing Vasceptor® include the many improvements in biomarkers of inflammation seen in rodent studies.
+-   Additional investigational rationale for testing Vasceptor® include the many improvements in biomarkers of inflammation seen in rodent studies.
 
 ![](../images/2025/04/sickle-cell-in-adults.jpg.webp)
 
@@ -61,18 +61,18 @@ toc:
 
 ![](../images/2025/04/RBC-vs-Sickle-Cell.png)
 
-**Vasceptor® shows promise in addressing limitations of currently available FDA Sickle Cell Disease therapies because it:**
+**Vasceptor® shows promise in addressing limitations of currently available Sickle Cell Disease therapies because it has the potential to:**
 
--   Prevents/reduces sickling of red blood cells.
--   Enhances tissue oxygenation.
--   Relieves pain.
--   Reduces systemic inflammation.
--   Stabilizes red blood cells.
--   Limits organ damage.
--   Prophylactically prevents vaso-occlusive crisis.
--   Limits oxidative damage.
--   Prevents mitochondrial dysfunction.
--   Prevents and reverses endothelial dysfunction.
--   Enhances nitric oxide production in the vasculature.
+-   Prevent/reduce sickling of red blood cells.
+-   Enhance tissue oxygenation.
+-   Relieve pain.
+-   Reduce systemic inflammation.
+-   Stabilize red blood cells.
+-   Limit organ damage.
+-   Prophylactically prevent vaso-occlusive crisis.
+-   Limit oxidative damage.
+-   Prevent mitochondrial dysfunction.
+-   Prevent and reverse endothelial dysfunction.
+-   Enhance nitric oxide production in the vasculature.
 -   Does not alter hemoglobin oxygen binding properties.
 -   Curcumin is FDA recognized as a Generally Recognized As Safe (GRAS) ingredient.
