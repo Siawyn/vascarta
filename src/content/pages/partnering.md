@@ -25,7 +25,7 @@ cta:
 
 Vascarta seeks strategic commercial partners to help develop and commercialize its unique technologies. We are dedicated to bringing to market New Molecular Entities (NMEs) that treat pain and inflammation. We have three foundational assets:
 
-**Asset #1** - A patented topical, transdermal delivery technology (Vasporta™) that facilitates superior clinical translation of small molecules compared to oral administration.
+**Asset #1** - A patented topical, transdermal delivery technology (Vasporta™) that has the potential to facilitate superior clinical translation of small molecules compared to oral administration.
 
 -   The Vasporta™ technology has directly led to our lead product candidate Vasceptor® (VAS-101) which delivers curcumin transdermally and transmucosally.  Moreover, Vascarta already has successfully applied the Vasporta™ technology to other compounds beyond the curcumin used in Vasceptor®.
 
