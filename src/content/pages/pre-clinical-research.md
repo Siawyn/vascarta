@@ -31,7 +31,7 @@ Multiple preclinical studies \[[Newsroom, Media Highlights & Press Releases | Va
 -   **Deactivation of activated mast cells: Significance.**
     -   Mast cell activation drives inflammation and neuropathic pain.
 -   **Decrease in Interleukin 17 (IL-17): Significance.**
-    -   Elevated levels of IL-17are connected with neuroinflammation and associated pain.
+    -   Elevated levels of IL-17 are connected with neuroinflammation and associated pain.
     -   Mast cell activation and elevated IL-17 are coupled and together promote multiple clinical sequelae in SCD and other pro-inflammatory diseases.
 -   **Novel red blood cell-based drug delivery: Significance.**
     -   Rapid restoration of vascular homeostasis thus creating the possibility of interventional treatment as well as prevention of acute VOC events.

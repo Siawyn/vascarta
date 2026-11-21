@@ -86,7 +86,7 @@ The primary goal is collecting stronger, more reliable evidence about both effec
 
 When results come back sufficiently positive, Phase 3 studies can provide the evidence needed to move into regulatory review.
 
-### Why Does Phase 3 Matters So Much?
+### Why Does Phase 3 Matter So Much?
 A larger group of study participants gives researchers a lot more information about how a treatment actually performs across different kinds of people, not just the narrower group tested earlier.
 
 Researchers can sometimes catch rarer side effects here that simply never showed up in smaller earlier studies. They can also get a clearer read on whether the treatment produces genuinely meaningful clinical outcomes, not just statistically interesting ones.

@@ -73,7 +73,7 @@ As described below, Sickle Cell Disease has suboptimal approved therapies with u
 | Adakveo | Novartis | IV Infusion | P-selectin blocker, prevents RBC from sticking | Serious adverse events and side effects | \>$100K/year | Future uncertain, withdrawn from EU in Aug 2023 |
 | Voxelotor | Pfizer | Oral Tablets | Inhibits HbS polymerization | Serious side effects | \>$100K/year | Withdrawn globally in Sept 2024 |
 | Casgevy | Vertex | IV Infusion | Gene Editing | Cost prohibitive, very limited use | $2.2 million (one time) | One-time use |
-| Lyfgenia | Bluebird Bio | IV Infusion | Gene Editing | Cost prohibitive, very limited use | $3.1 million (one time) | One-time use |
+| Lyfgenia | Bluebird Bio | IV Infusion | Gene Addition | Cost prohibitive, very limited use | $3.1 million (one time) | One-time use |
 
 ## Vasceptor® Represents A Potential Solution for SCD Patients
 
@@ -159,9 +159,7 @@ Current drugs used for OA are generic with varying degrees of effectiveness
 
 ## Glioblastoma and Pancreatic Cancer Opportunity Overview
 
-There is a substantial unmet need given the relative 5-year survivability of Glioblastoma is only around 5% and the 5-year survivability of Pancreatic Cancer is only 13%. The value of anti-cancer technology using novel means to overcome tumor defenses, which is offered via the Vascarta-CUNY anti-cancer linker technology, can be illustrated with Merck’s acquisition of a Yale-developed anti-cancer technology.
-
-[https://ventures.yale.edu/news/yale-spinout-modifi-biosciences-acquired-merck](https://ventures.yale.edu/news/yale-spinout-modifi-biosciences-acquired-merck)
+There is a substantial unmet need given the relative 5-year survivability of Glioblastoma is only around 5% and the 5-year survivability of Pancreatic Cancer is only 13%.
 
 Commercial projections on file.
 

@@ -37,7 +37,7 @@ Vascarta has completed a number of preclinical efficacy studies and others are i
 <details class="faq">
 <summary>Since turmeric/curcumin is widely available as a dietary supplement, how can Vascarta have patent protection for Vasceptor®?</summary>
 
-The Vasceptor® formulation is patented. The technology underlying the Vasceptor® formulation is patented. For potential partners with Vascarta, we can schedule a patent discussion to provide assurance of strong intellectual property protection.
+The Vasceptor® formulation is patented. The technology underlying the Vasceptor® formulation is patented. For potential partners with Vascarta, we can schedule a patent discussion to discuss Vascarta’s patent portfolio and intellectual property position.
 
 </details>
 
