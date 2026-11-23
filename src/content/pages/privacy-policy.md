@@ -9,8 +9,6 @@ seoTitle: "Privacy Policy | Vascarta"
 seoDescription: "How Vascarta collects, uses and protects personal information submitted through this website."
 ---
 
-<p class="callout"><strong>Draft for legal review.</strong> This policy is a working draft and has not yet been approved by Vascarta’s counsel. Wording in [square brackets] still needs to be confirmed.</p>
-
 Effective date: [date of launch]
 
 Vascarta Inc. (“Vascarta,” “we,” “us”) respects your privacy. This policy explains what personal information we collect through vascarta.com (the “website”), how we use it, and the choices you have.
@@ -46,9 +44,9 @@ We use a small number of trusted companies to run the website. They process info
 -   **Microsoft** provides our company email service, where your messages are stored.
 We may also disclose information if required by law, to protect our rights or the safety of others, or as part of a merger, acquisition or sale of assets.
 
-## How Long We Keep Information
+## Records Retention
 
-We keep contact form messages and emails for as long as needed to respond to you and for our ordinary business records, [generally no longer than X years], unless a longer period is required by law.
+We keep personal information only as long as needed for the purposes described in this policy, generally no longer than three years after your last interaction with us, unless a longer period is required by law or for a legitimate business purpose such as resolving disputes.
 
 ## Security
 
@@ -64,7 +62,25 @@ This website is not directed to children under 13, and we do not knowingly colle
 
 ## Visitors Outside the United States
 
-Vascarta is based in the United States, and information you send us is processed in the United States. [Counsel to confirm whether any additional international wording is needed.]
+This site is operated from the United States and is intended for U.S. visitors. If you access it from outside the United States, you understand that your information will be transferred to and processed in the United States, where data protection laws may differ from those in your country.
+
+## Additional Information for Visitors in the European Economic Area, United Kingdom and Switzerland
+
+**Who is responsible for your information.** Vascarta Inc., 4 Chatham Road, 2nd Fl., Summit, NJ 07901, is the controller of personal information collected through this site. You can reach us at [rprince@vascarta.com](mailto:rprince@vascarta.com).
+
+**Why we use your information and our legal bases.** We use your information to respond to your inquiries and explore potential partnerships, which we do on the basis of our legitimate interests in operating our business and communicating with prospective partners, investors and collaborators. We use it to secure and improve the site, also on the basis of legitimate interests. We send marketing communications and use non-essential cookies only where you have given consent, which you may withdraw at any time. We also use information where necessary to comply with legal obligations. Where we rely on legitimate interests, we balance them against your rights and interests.
+
+**Sensitive information.** Please do not submit health or other special category information through this site. We do not intend to collect it.
+
+**Your rights.** Subject to applicable law, you have the right to access your personal information, to have it corrected or erased, to restrict or object to its use, to receive it in a portable format, and to withdraw consent at any time without affecting prior processing. To exercise these rights, contact us at [rprince@vascarta.com](mailto:rprince@vascarta.com). We will respond within one month, and may ask you to verify your identity.
+
+**International transfers.** We are based in the United States, so your information will be transferred to and processed there. Where required, we rely on safeguards such as the European Commission’s Standard Contractual Clauses and the UK International Data Transfer Addendum, or another lawful transfer mechanism.
+
+**Retention.** We keep personal information as described in the “Records Retention” section of this policy.
+
+**Complaints.** You may lodge a complaint with your local data protection authority, such as the UK Information Commissioner’s Office or the supervisory authority in your EU country. We would appreciate the chance to address your concerns first, so please contact us.
+
+**Cookies.** Where required by law, we place non-essential cookies only after obtaining your consent through our cookie banner.
 
 ## Changes to This Policy
 

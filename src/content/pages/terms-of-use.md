@@ -9,8 +9,6 @@ seoTitle: "Terms of Use | Vascarta"
 seoDescription: "The terms that apply to your use of the Vascarta website."
 ---
 
-<p class="callout"><strong>Draft for legal review.</strong> These terms are a working draft and have not yet been approved by Vascarta’s counsel. Wording in [square brackets] still needs to be confirmed.</p>
-
 Effective date: [date of launch]
 
 These Terms of Use govern your use of vascarta.com (the “website”), operated by Vascarta Inc. (“Vascarta,” “we,” “us”). By using the website, you agree to these terms. If you do not agree, please do not use the website.
@@ -27,7 +25,7 @@ The website contains forward-looking statements, which are subject to risks and 
 
 ## Intellectual Property
 
-The website and its content, including text, graphics, logos, images and video, are owned by Vascarta or its licensors and are protected by copyright, trademark and other laws. Vasceptor®, Vasporta™ and the Vascarta name and logo are trademarks of Vascarta Inc. [Counsel to confirm the trademark list and registration status.] Other names and marks belong to their respective owners.
+The website and its content, including text, graphics, logos, images and video, are owned by Vascarta or its licensors and are protected by copyright, trademark and other laws. Vasceptor®, Vasporta™ and the Vascarta name and logo are trademarks of Vascarta Inc. Other names and marks belong to their respective owners.
 
 You may view, download and print pages from the website for your personal, non-commercial use, provided you keep any copyright and other notices. Any other use requires our written permission.
 
@@ -64,7 +62,7 @@ You agree to indemnify and hold harmless Vascarta and its directors, officers, e
 
 ## Governing Law
 
-These terms are governed by the laws of the State of [state], without regard to its conflict-of-law rules. Any dispute arising from these terms or the website will be resolved in the state or federal courts located in [county and state], and you consent to their jurisdiction.
+These Terms of Use and any dispute arising out of or relating to them or your use of this site are governed by the laws of the State of Delaware, without regard to its conflict-of-law principles. You and Vascarta Inc. agree that any such dispute will be brought exclusively in the state courts located in Union County, New Jersey, or the United States District Court for the District of New Jersey, and you consent to the personal jurisdiction and venue of those courts. Nothing in this section prevents Vascarta from seeking injunctive or other equitable relief in any court of competent jurisdiction to protect its intellectual property or confidential information. This section applies to the fullest extent permitted by law and does not limit any mandatory consumer protection rights you may have in your country of residence.
 
 ## Changes to These Terms
 

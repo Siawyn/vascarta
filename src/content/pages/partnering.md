@@ -51,7 +51,7 @@ Please see below for Vascarta’s assessment of commercial opportunities in:
 
 ## Sickle Cell Disease Overview
 
-As described below, Sickle Cell Disease has suboptimal approved therapies with unmet needs that may be addressed by Vasceptor®. Commercial projections on file.
+As described below, Sickle Cell Disease has suboptimal approved therapies with unmet needs that may be addressed by Vasceptor®. Additional information is available to qualified parties under a confidentiality agreement.
 
 ## Suboptimal Approved Sickle Cell Disease (SCD) Therapies
 
@@ -97,7 +97,7 @@ As described below, Sickle Cell Disease has suboptimal approved therapies with u
 -   **Global SCD Market:** Estimated to garner around USD $50.45 billion by 2032 and is expanding at a healthy CAGR of 35.1% from 2023 to 2032 ([BioSpace](https://www.biospace.com/sickle-cell-disease-treatment-market-size-to-garner-around-usd-50-45-billion-by-2032))
 -   BioPharma is heavily invested in SCD R&D
 -   High reimbursement for sickle cell therapies has been established in the USA & EU
--   Commercial projections on file
+-   Additional information is available to qualified parties under a confidentiality agreement
 
 
 ## Osteoarthritis Overview
@@ -160,5 +160,5 @@ Current drugs used for OA are generic with varying degrees of effectiveness
 
 There is a substantial unmet need given the relative 5-year survivability of Glioblastoma is only around 5% and the 5-year survivability of Pancreatic Cancer is only 13%.
 
-Commercial projections on file.
+Additional information is available to qualified parties under a confidentiality agreement.
 
