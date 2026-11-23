@@ -80,6 +80,7 @@ Travis L. Gering is an international corporate and securities lawyer with over 3
 </div>
 </div>
 
+<!-- Hidden until bio and headshot arrive
 <div class="person">
 
 <div class="person__placeholder" aria-hidden="true">BA</div>
@@ -92,6 +93,7 @@ Travis L. Gering is an international corporate and securities lawyer with over 3
 
 </div>
 </div>
+-->
 
 <div class="person">
 
@@ -116,11 +118,11 @@ Richard Serbin is an attorney and pharmacist. He has worked in the pharmaceutica
 
 <div class="person">
 
-![Dr. Scott Braunstein, M.D.](../images/2026/02/image0-4-copy.jpg)
+![Scott Braunstein, M.D.](../images/2026/02/image0-4-copy.jpg)
 
 <div class="person__body">
 
-### Dr. Scott Braunstein, M.D.
+### Scott Braunstein, M.D.
 
 <p class="person__role">Scientific Advisor</p>
 

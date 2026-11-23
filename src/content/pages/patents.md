@@ -24,7 +24,7 @@ Corresponding patent applications covering the formulation and its medical and t
 
 The Vascarta patent portfolio is designed to provide multi-layered protection that may limit competitors’ ability to develop copycat products. The formulation patents claim the specific combination of a nitric oxide booster in a polyol solvent, which the Company believes would make it difficult to replicate the functional properties without infringing. This protection is further supported by method patents covering a wide range of therapeutic and transfusion-related applications, from chronic diseases to acute clinical conditions. By pursuing rights across formulations, methods of treatment, and methods of use, the portfolio is intended to create meaningful legal barriers against unauthorized use, and the Company intends to enforce its patent rights where appropriate.
 
-In addition, Vascarta holds exclusive license rights to a novel method designed to enhance the safety and efficacy of existing cancer therapies through complementary mechanisms of action enabled by proprietary linker chemistry. This license broadens the Company’s IP position beyond formulation and delivery, expanding into adjacent oncology applications. The licensed technology is the subject of international PCT application [WO2025075877](https://patents.google.com/patent/WO2025075877A1/en?oq=WO2025075877), which has entered the national phase in Australia, Canada, Japan and the United States. These applications remain under examination, no patents have yet been granted in this family, and they are not included in the patent counts above.
+In addition, Vascarta holds exclusive license rights to a novel method designed to enhance the safety and efficacy of existing cancer therapies through complementary mechanisms of action enabled by proprietary linker chemistry. This license broadens the Company’s IP position beyond formulation and delivery, expanding into adjacent oncology applications. The licensed technology is the subject of international PCT application [WO2025075877](https://patents.google.com/patent/WO2025075877A1/en?oq=WO2025075877), which has entered the national phase in Australia, Canada, Japan and the United States. These applications remain under examination, no patents have yet been granted in this family, and they are not included in the patents below.
 
 ## Table 1: Issued Patents
 
@@ -71,7 +71,5 @@ In addition, Vascarta holds exclusive license rights to a novel method designed 
 | U.S. 18/487,659 | Filed Oct. 16, 2023 | Nitric Oxide Releasing Device |
 | U.S. 18/794,030 | Filed Aug. 5, 2024 | Transdermal Delivery Formulations |
 | U.S. 18/944,844 | Filed Nov. 12, 2024 | Transdermal Delivery Formulations |
-
-Anti-Cancer Linker Chemistry Patents Status - An international PCT application was published as [WO2025075877](https://patents.google.com/patent/WO2025075877A1/en?oq=WO2025075877). This PCT was nationalized in Australia, Canada, Japan and the United States. The applications are under review in each country’s Patent Office and have not (yet) been approved.
 
 [Contact Us](/contact-us/)
