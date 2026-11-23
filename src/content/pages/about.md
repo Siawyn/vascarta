@@ -52,7 +52,7 @@ Dr. Richard Prince's successful 40-year career in life science includes multivar
 
 <div class="person">
 
-![Joel Friedman, MD, PhD](../images/2024/12/Dr.-Joel-Friedman-MD-PhD.jpg)
+![Joel Friedman, MD, PhD](../images/2026/11/joel-friedman.jpg)
 
 <div class="person__body">
 
