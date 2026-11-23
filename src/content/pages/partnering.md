@@ -62,18 +62,18 @@ As described below, Sickle Cell Disease has suboptimal approved therapies with u
 -   Patients continue to experience frequent pain and rely on opioids
 -   Physicians are discouraged from prescribing opioids
 -   Recently approved gene therapies are cost prohibitive ($2+ million)
--   Oxbryta and Adakveo were recently withdrawn from the market
+-   Oxbryta was withdrawn globally (Sept 2024); Adakveo was withdrawn in the EU (2023)
 
 ## FDA-Approved SCD Therapies
 
 | Product | Company | Dosage Form | Mechanism of Action | Limitations | List Price | Commercial Comment |
 | --- | --- | --- | --- | --- | --- | --- |
 | Hydroxyurea | Generic | Oral Capsule | Raises Fetal Hemoglobin | Poor compliance | $500–$1,000/year | Generic |
-| Endari | Emmaus Life Sciences | Oral Powder | Regulates and prevents oxidative damage in the RBC | Poor compliance, difficult to take | \>$40K/year | Generic available as of July 2024 |
+| Endari | Emmaus Life Sciences | Oral Powder | Regulates and prevents oxidative damage in the RBC | Poor compliance, difficult to take | \>$40K/year | [Generic available as of July 2024](https://www.drugs.com/availability/generic-endari.html) |
 | Adakveo | Novartis | IV Infusion | P-selectin blocker, prevents RBC from sticking | Serious adverse events and side effects | \>$100K/year | Future uncertain, withdrawn from EU in Aug 2023 |
 | Voxelotor | Pfizer | Oral Tablets | Inhibits HbS polymerization | Serious side effects | \>$100K/year | Withdrawn globally in Sept 2024 |
 | Casgevy | Vertex | IV Infusion | Gene Editing | Cost prohibitive, very limited use | $2.2 million (one time) | One-time use |
-| Lyfgenia | Bluebird Bio | IV Infusion | Gene Addition | Cost prohibitive, very limited use | $3.1 million (one time) | One-time use |
+| Lyfgenia | Genetix Biotherapeutics (formerly bluebird bio) | IV Infusion | Gene Addition | Cost prohibitive, very limited use | $3.1 million (one time) | One-time use |
 
 ## Vasceptor® Represents A Potential Solution for SCD Patients
 
@@ -94,7 +94,7 @@ As described below, Sickle Cell Disease has suboptimal approved therapies with u
 
 ## Market Opportunity – Sickle Cell Disease
 
--   **Global SCD Market:** Estimated to garner around USD $50.45 billion by 2032 and is expanding at a healthy CAGR of 35.1% from 2023 to 2032
+-   **Global SCD Market:** Estimated to garner around USD $50.45 billion by 2032 and is expanding at a healthy CAGR of 35.1% from 2023 to 2032 ([BioSpace](https://www.biospace.com/sickle-cell-disease-treatment-market-size-to-garner-around-usd-50-45-billion-by-2032))
 -   BioPharma is heavily invested in SCD R&D
 -   High reimbursement for sickle cell therapies has been established in the USA & EU
 -   Commercial projections on file
@@ -116,7 +116,6 @@ As described in the slides below, there are many Osteoarthritis sufferers, but c
 -   Huge economic impact and cost to the healthcare system:
     -   **Lost earnings:** $71.3 billion
     -   **Medical cost:** $65.5 billion
--   In 2006, OA led to an estimated **2 million fractures** in the U.S.
 
 ## Limitations of Current Osteoarthritis (OA) Therapies
 
