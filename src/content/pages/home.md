@@ -21,7 +21,7 @@ home:
     heading: "Innovating treatments for chronic diseases and cancer via transdermal loading of drugs into circulating blood cells for targeted anti-inflammatory activity"
     text: "Leading areas of study are Sickle Cell Disease, Osteoarthritis, and Cancer."
   assets:
-    - title: "Vasporta™ Transdermal Delivery"
+    - title: "Vasporta® Transdermal Delivery"
       text: "A patented topical system that is designed to enhance absorption, bypass oral bioavailability issues, and offer a needle-free alternative to injections."
       link: { label: "Our patents", href: "/patents/" }
     - title: "Our Lead Product Candidate: VAS-101"

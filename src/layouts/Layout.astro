@@ -42,7 +42,7 @@ const artVariant = { About: 'a', Science: 'b', Partnering: 'c', News: 'd', Compa
 		<meta name="generator" content={Astro.generator} />
 		<title>{docTitle}</title>
 		{description && <meta name="description" content={description} />}
-		{noindex && <meta name="robots" content="noindex" />}
+		{(noindex || import.meta.env.PUBLIC_NOINDEX === "true") && <meta name="robots" content="noindex" />}
 	</head>
 	<body>
 		<a class="skip-link" href="#main">Skip to content</a>

@@ -7,14 +7,14 @@ wpId: 13913
 date: "2025-04-08 12:53:18"
 modified: "2026-08-20 06:16:06"
 seoTitle: "Preclinical Research For Drug Development | Vascarta Biotech"
-seoDescription: "Discover expert preclinical research services at Vascarta, supporting drug development with reliable studies, safety testing, and data for clinical trials."
+seoDescription: "Learn about Vascarta’s preclinical research programs supporting the development of its investigational drug candidates."
 toc:
   - { label: "Sickle Cell Disease", href: "#sickle-cell-disease" }
   - { label: "Osteoarthritis", href: "#osteoarthritis" }
   - { label: "Chemotherapy Side Effects", href: "#chemotherapy-induced-neurological-side-effects" }
 ---
 
-Vascarta is currently clinically focused on two conditions representing unmet medical needs: **Sickle Cell Disease** and **Osteoarthritis in the elderly intolerant to NSAIDs**. Vascarta and our research collaborators have also published pre-clinical research showing the therapeutic potential of its versatile Vasporta™ drug delivery platform and anti-cancer linker “STO” technologies (i.e., [glioblastoma; pancreatic cancer](https://www.prnewswire.com/news-releases/vascarta-and-cuny-report-preclinical-breakthrough-in-glioblastoma-treatment-302608991.html)). Refer to the Media page for a chronological listing of publications.
+Vascarta is currently clinically focused on two conditions representing unmet medical needs: **Sickle Cell Disease** and **Osteoarthritis in the elderly intolerant to NSAIDs**. Vascarta and our research collaborators have also published pre-clinical research showing the therapeutic potential of its versatile Vasporta® drug delivery platform and anti-cancer linker “STO” technologies (i.e., [glioblastoma; pancreatic cancer](https://www.prnewswire.com/news-releases/vascarta-and-cuny-report-preclinical-breakthrough-in-glioblastoma-treatment-302608991.html)). Refer to the Media page for a chronological listing of publications.
 
 ## Sickle Cell Disease
 

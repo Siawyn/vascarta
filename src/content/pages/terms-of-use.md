@@ -25,7 +25,7 @@ The website contains forward-looking statements, which are subject to risks and 
 
 ## Intellectual Property
 
-The website and its content, including text, graphics, logos, images and video, are owned by Vascarta or its licensors and are protected by copyright, trademark and other laws. Vasceptor®, Vasporta™ and the Vascarta name and logo are trademarks of Vascarta Inc. Other names and marks belong to their respective owners.
+The website and its content, including text, graphics, logos, images and video, are owned by Vascarta or its licensors and are protected by copyright, trademark and other laws. Vasceptor®, Vasporta® and the Vascarta name and logo are trademarks of Vascarta Inc. Other names and marks belong to their respective owners.
 
 You may view, download and print pages from the website for your personal, non-commercial use, provided you keep any copyright and other notices. Any other use requires our written permission.
 

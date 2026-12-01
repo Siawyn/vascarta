@@ -12,7 +12,7 @@ seoDescription: "Review Vascarta’s disclaimer to understand the use of site co
 
 ## Investigational Products
 
-VAS-101 and the Vasporta™ technology are investigational. They have not been approved by the U.S. Food and Drug Administration or any other regulatory authority for any use, and their safety and efficacy have not been established. Nothing on this site is a claim of safety or effectiveness, or medical advice. There is no assurance that clinical trials will succeed, that regulatory approval will be obtained, or that any product will be commercialized.
+VAS-101 and the Vasporta® technology are investigational. They have not been approved by the U.S. Food and Drug Administration or any other regulatory authority for any use, and their safety and efficacy have not been established. Nothing on this site is a claim of safety or effectiveness, or medical advice. There is no assurance that clinical trials will succeed, that regulatory approval will be obtained, or that any product will be commercialized.
 
 ## Forward-Looking Statements and Risks
 

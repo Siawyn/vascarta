@@ -25,12 +25,12 @@ cta:
 
 Vascarta seeks strategic commercial partners to help develop and commercialize its unique technologies. We are dedicated to bringing to market New Molecular Entities (NMEs) that treat pain and inflammation. We have three foundational assets:
 
-**Asset #1** - A patented topical, transdermal delivery technology (Vasporta™) that has the potential to facilitate superior clinical translation of small molecules compared to oral administration.
+**Asset #1** - A patented topical, transdermal delivery technology (Vasporta®) that has the potential to facilitate superior clinical translation of small molecules compared to oral administration.
 
--   The Vasporta™ technology has directly led to our lead product candidate Vasceptor® (VAS-101) which delivers curcumin transdermally and transmucosally.
--   Vascarta already has applied the Vasporta™ technology to other compounds beyond the curcumin used in Vasceptor®.
+-   The Vasporta® technology has directly led to our lead product candidate Vasceptor® (VAS-101) which delivers curcumin transdermally and transmucosally.
+-   Vascarta already has applied the Vasporta® technology to other compounds beyond the curcumin used in Vasceptor®.
 
-**Asset #2** - Our Lead Drug Candidate Vasceptor® (VAS-101) is intended to harness the anti-inflammatory efficacy of curcumin through patented transdermal delivery (Vasporta™) overcoming limited bioavailability and suboptimal effectiveness of oral dosing.
+**Asset #2** - Our Lead Drug Candidate Vasceptor® (VAS-101) is intended to harness the anti-inflammatory efficacy of curcumin through patented transdermal delivery (Vasporta®) overcoming limited bioavailability and suboptimal effectiveness of oral dosing.
 
 -   Vasceptor® (VAS-101) is being clinically studied for its potential to enable significant advances in the treatment of Sickle Cell Disease and Osteoarthritis. Both of these are indications with large commercial potential. Phase I clinical trials for Sickle Cell Disease and Osteoarthritis were completed in 2025.
 -   Moreover, Vasceptor® has demonstrated promising pre-clinical results in several additional health conditions including Red Blood Cell Preservation & Storage, and Inflammaging.
@@ -38,7 +38,7 @@ Vascarta seeks strategic commercial partners to help develop and commercialize i
 **Asset #3** - Exclusive license rights to a novel method for enhancing existing cancer therapies through unique and complementary mechanisms of action via unique linker chemistry.
 
 -   The “STO” novel technology has yielded promising preclinical results in Glioblastoma and Pancreatic Cancer. The technology also has the potential to be applied to other solid forms of cancer.
--   In addition, a pharmaceutical partner has the potential to use Vascarta’s Vasporta™ and anti-cancer linking technologies to simplify drug delivery, increase bioavailability of oral administered assets, improve drug efficacy, improve safety profile, and/or strengthen patent protection of its own molecules.
+-   In addition, a pharmaceutical partner has the potential to use Vascarta’s Vasporta® and anti-cancer linking technologies to simplify drug delivery, increase bioavailability of oral administered assets, improve drug efficacy, improve safety profile, and/or strengthen patent protection of its own molecules.
 
 ## Market Research For Selected Indications
 

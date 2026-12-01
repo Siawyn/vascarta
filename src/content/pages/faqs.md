@@ -42,9 +42,9 @@ The Vasceptor® formulation is patented. The technology underlying the Vasceptor
 </details>
 
 <details class="faq">
-<summary>Can the Vasporta™ patented topical, transdermal delivery technology be applied to other compounds besides curcumin?</summary>
+<summary>Can the Vasporta® patented topical, transdermal delivery technology be applied to other compounds besides curcumin?</summary>
 
-Yes, Vascarta has demonstrated that Vasporta™ technology delivers compounds ranging from botanicals to chemotherapeutics.
+Yes, Vascarta has demonstrated that Vasporta® technology delivers compounds ranging from botanicals to chemotherapeutics.
 
 </details>
 
@@ -74,9 +74,9 @@ No, we believe the linker chemistry technology will have applicability for many 
 </details>
 
 <details class="faq">
-<summary>Do you expect many of the resulting novel linked anti-cancer molecules to be able to be delivered transdermally via Vasporta™?</summary>
+<summary>Do you expect many of the resulting novel linked anti-cancer molecules to be able to be delivered transdermally via Vasporta®?</summary>
 
-Initial research results show that the novel compound STO-2, which links the proven anti-cancer therapeutic Gemzar® (Gemcitabine) with curcumin, can be effectively delivered via Vasporta™, a more convenient delivery method versus injection or infusion.
-Based on solubility assessments, we believe many other novel, linked, anti-cancer molecules can be delivered transdermally via Vasporta™.
+Initial research results show that the novel compound STO-2, which links the proven anti-cancer therapeutic Gemzar® (Gemcitabine) with curcumin, can be effectively delivered via Vasporta®, a more convenient delivery method versus injection or infusion.
+Based on solubility assessments, we believe many other novel, linked, anti-cancer molecules can be delivered transdermally via Vasporta®.
 
 </details>

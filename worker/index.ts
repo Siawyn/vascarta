@@ -55,6 +55,7 @@ async function handleContact(request: Request, env: Env): Promise<Response> {
 		message: field('message'),
 	};
 	if (!data.name || !data.email || !data.message) return reply(false, 'Please fill in your name, email and message.', 400);
+	if (String(form.get('agree') ?? '') !== 'yes') return reply(false, 'Please agree to the Terms of Use and Privacy Policy.', 400);
 	if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) return reply(false, 'Please enter a valid email address.', 400);
 	for (const [key, max] of Object.entries(LIMITS)) {
 		if (data[key as keyof typeof LIMITS].length > max) return reply(false, `Your ${key} is too long.`, 400);
@@ -101,6 +102,8 @@ async function sendEmail(data: Submission, origin: Origin, env: Env): Promise<bo
 		['Contact', `${data.name} <${data.email}>`],
 		...(data.phone ? [['Phone', data.phone] as [string, string]] : []),
 		['Topic', data.topic],
+		// The visitor had to tick the required consent box; the worker rejects submissions without it.
+		['Agreed to Terms of Use and Privacy Policy', `Yes (${new Date().toISOString().replace('T', ' ').slice(0, 19)} UTC)`],
 	];
 	const footer = [
 		`This message was sent from the contact form on ${origin.formUrl}. Replies will be sent to the originator (${data.email}).`,

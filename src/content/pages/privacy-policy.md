@@ -15,7 +15,7 @@ Vascarta Inc. (“Vascarta,” “we,” “us”) respects your privacy. This p
 
 ## Information We Collect
 
-**Information you give us.** When you use our contact form, we collect the details you enter: your name, email address, phone number (optional), the topic you choose and your message. The form also includes a hidden field that visitors do not see; it is used only to detect automated spam. If you email or call us directly, we receive the information you choose to share.
+**Information you give us.** When you use our contact form, we collect the details you enter: your name, email address, phone number (optional), the topic you choose, your message and your agreement to our Terms of Use and this policy. The form also includes a hidden field that visitors do not see; it is used only to detect automated spam. If you email or call us directly, we receive the information you choose to share.
 
 **Information collected automatically.** Like most websites, our hosting provider records basic technical information when you visit, such as your IP address, browser type, the pages you request and the date and time of your visit. This information is used to deliver the website, keep it secure and fix problems.
 

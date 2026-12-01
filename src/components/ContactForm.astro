@@ -39,8 +39,13 @@ const topics = ['Partnering', 'Scientific collaboration', 'Media', 'Corporate de
 			</select>
 		</div>
 		<label class="float-field">
-			<textarea name="message" placeholder=" " rows="6" required maxlength="5000"></textarea>
+			<textarea name="message" placeholder=" " rows="6" required maxlength="5000" aria-describedby="contact-form-health"></textarea>
 			<span>Message *</span>
+		</label>
+		<p class="contact-form__hint" id="contact-form-health">Please do not include health or medical information in your message.</p>
+		<label class="contact-form__consent">
+			<input type="checkbox" name="agree" value="yes" required />
+			<span>I agree to the <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use</a> and <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>. *</span>
 		</label>
 		<!-- Honeypot: hidden from people, filled in by bots -->
 		<label class="contact-form__trap" aria-hidden="true">
@@ -49,7 +54,6 @@ const topics = ['Partnering', 'Scientific collaboration', 'Media', 'Corporate de
 		<div class="cf-turnstile" data-sitekey={TURNSTILE_SITE_KEY}></div>
 		<p class="contact-form__status" role="status" aria-live="polite" hidden></p>
 		<button type="submit" class="button">Send Message</button>
-		<p class="contact-form__note">Read our <a href="/privacy-policy/">Privacy Policy</a> to see how we handle the details you send.</p>
 	</form>
 </section>
 
