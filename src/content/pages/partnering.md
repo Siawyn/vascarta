@@ -61,23 +61,23 @@ As described below, Sickle Cell Disease has suboptimal approved therapies with u
 -   Existing treatments do not adequately reduce blood transfusions
 -   Patients continue to experience frequent pain and rely on opioids
 -   Physicians are discouraged from prescribing opioids
--   Recently approved gene therapies are cost prohibitive ($2+ million)
+-   Recently approved gene therapies are cost prohibitive
 -   Oxbryta was withdrawn globally (Sept 2024); Adakveo was withdrawn in the EU (2023)
 
 ## FDA-Approved SCD Therapies
 
-| Product | Company | Dosage Form | Mechanism of Action | Limitations |
+| Product | Company | Dosage Form | Mechanism of Action | Commercial Comment |
 | --- | --- | --- | --- | --- |
-| Hydroxyurea | Generic | Oral Capsule | Raises Fetal Hemoglobin | Poor compliance |
-| Endari | Emmaus Life Sciences | Oral Powder | Regulates and prevents oxidative damage in the RBC | Poor compliance, difficult to take |
-| Adakveo | Novartis | IV Infusion | P-selectin blocker, prevents RBC from sticking | Serious adverse events and side effects |
-| Voxelotor | Pfizer | Oral Tablets | Inhibits HbS polymerization | Serious side effects |
-| Casgevy | Vertex | IV Infusion | Gene Editing | Cost prohibitive, very limited use |
-| Lyfgenia | Genetix Biotherapeutics (formerly bluebird bio) | IV Infusion | Gene Addition | Cost prohibitive, very limited use |
+| Hydroxyurea | Generic | Oral Capsule | Raises Fetal Hemoglobin | Generic |
+| Endari | Emmaus Life Sciences | Oral Powder | Regulates and prevents oxidative damage in the RBC | [Generic available as of July 2024](https://www.drugs.com/availability/generic-endari.html) |
+| Adakveo | Novartis | IV Infusion | P-selectin blocker, prevents RBC from sticking | Withdrawn from EU in Aug 2023 |
+| Voxelotor | Pfizer | Oral Tablets | Inhibits HbS polymerization | Withdrawn globally in Sept 2024 |
+| Casgevy | Vertex | IV Infusion | Gene Editing | One-time use |
+| Lyfgenia | Genetix Biotherapeutics (formerly bluebird bio) | IV Infusion | Gene Addition | One-time use |
 
 ## Vasceptor® Represents A Potential Solution for SCD Patients
 
-**Vasceptor® is intended to address limitations of FDA-approved SCD therapies:**
+**Vasceptor® is intended to address unmet needs in SCD:**
 
 -   Relieves pain
 -   Reduces systemic inflammation

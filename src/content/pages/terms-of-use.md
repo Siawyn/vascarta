@@ -9,7 +9,7 @@ seoTitle: "Terms of Use | Vascarta"
 seoDescription: "The terms that apply to your use of the Vascarta website."
 ---
 
-Effective date: [date of launch]
+Effective date: December 1, 2026
 
 These Terms of Use govern your use of vascarta.com (the “website”), operated by Vascarta Inc. (“Vascarta,” “we,” “us”). By using the website, you agree to these terms. If you do not agree, please do not use the website.
 

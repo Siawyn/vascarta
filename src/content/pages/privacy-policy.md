@@ -9,7 +9,7 @@ seoTitle: "Privacy Policy | Vascarta"
 seoDescription: "How Vascarta collects, uses and protects personal information submitted through this website."
 ---
 
-Effective date: [date of launch]
+Effective date: December 1, 2026
 
 Vascarta Inc. (“Vascarta,” “we,” “us”) respects your privacy. This policy explains what personal information we collect through vascarta.com (the “website”), how we use it, and the choices you have.
 
