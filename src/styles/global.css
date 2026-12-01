@@ -1496,38 +1496,10 @@ img {
 	padding: 0;
 	accent-color: var(--teal-dark);
 }
-.site-notice .site-notice__terms {
-	margin-top: 0.5rem;
+.site-footer__legal .site-footer__terms {
+	margin-top: 0.35rem;
 }
-.site-notice__terms a {
-	color: inherit;
-	text-decoration: underline;
-}
-/* Contact form: health-information hint and required Terms/Privacy consent */
-.contact-form__hint {
-	margin: 0.4rem 0 0;
-	font-size: 0.9rem;
-	color: var(--muted);
-}
-.contact-form__consent {
-	display: flex;
-	align-items: flex-start;
-	gap: 0.6rem;
-	margin: 1rem 0;
-	font-size: 0.95rem;
-}
-.contact-form .contact-form__consent input {
-	flex: none;
-	width: 1.15rem;
-	height: 1.15rem;
-	margin: 0.15rem 0 0;
-	padding: 0;
-	accent-color: var(--teal-dark);
-}
-.site-notice .site-notice__terms {
-	margin-top: 0.5rem;
-}
-.site-notice__terms a {
+.site-footer__terms a {
 	color: inherit;
 	text-decoration: underline;
 }
