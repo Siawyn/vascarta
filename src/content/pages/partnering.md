@@ -66,14 +66,14 @@ As described below, Sickle Cell Disease has suboptimal approved therapies with u
 
 ## FDA-Approved SCD Therapies
 
-| Product | Company | Dosage Form | Mechanism of Action | Limitations | List Price | Commercial Comment |
-| --- | --- | --- | --- | --- | --- | --- |
-| Hydroxyurea | Generic | Oral Capsule | Raises Fetal Hemoglobin | Poor compliance | $500–$1,000/year | Generic |
-| Endari | Emmaus Life Sciences | Oral Powder | Regulates and prevents oxidative damage in the RBC | Poor compliance, difficult to take | \>$40K/year | [Generic available as of July 2024](https://www.drugs.com/availability/generic-endari.html) |
-| Adakveo | Novartis | IV Infusion | P-selectin blocker, prevents RBC from sticking | Serious adverse events and side effects | \>$100K/year | Future uncertain, withdrawn from EU in Aug 2023 |
-| Voxelotor | Pfizer | Oral Tablets | Inhibits HbS polymerization | Serious side effects | \>$100K/year | Withdrawn globally in Sept 2024 |
-| Casgevy | Vertex | IV Infusion | Gene Editing | Cost prohibitive, very limited use | $2.2 million (one time) | One-time use |
-| Lyfgenia | Genetix Biotherapeutics (formerly bluebird bio) | IV Infusion | Gene Addition | Cost prohibitive, very limited use | $3.1 million (one time) | One-time use |
+| Product | Company | Dosage Form | Mechanism of Action | Limitations |
+| --- | --- | --- | --- | --- |
+| Hydroxyurea | Generic | Oral Capsule | Raises Fetal Hemoglobin | Poor compliance |
+| Endari | Emmaus Life Sciences | Oral Powder | Regulates and prevents oxidative damage in the RBC | Poor compliance, difficult to take |
+| Adakveo | Novartis | IV Infusion | P-selectin blocker, prevents RBC from sticking | Serious adverse events and side effects |
+| Voxelotor | Pfizer | Oral Tablets | Inhibits HbS polymerization | Serious side effects |
+| Casgevy | Vertex | IV Infusion | Gene Editing | Cost prohibitive, very limited use |
+| Lyfgenia | Genetix Biotherapeutics (formerly bluebird bio) | IV Infusion | Gene Addition | Cost prohibitive, very limited use |
 
 ## Vasceptor® Represents A Potential Solution for SCD Patients
 

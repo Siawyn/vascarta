@@ -68,7 +68,7 @@ This site is operated from the United States and is intended for U.S. visitors. 
 
 **Who is responsible for your information.** Vascarta Inc., 4 Chatham Road, 2nd Fl., Summit, NJ 07901, is the controller of personal information collected through this site. You can reach us at [rprince@vascarta.com](mailto:rprince@vascarta.com).
 
-**Why we use your information and our legal bases.** We use your information to respond to your inquiries and explore potential partnerships, which we do on the basis of our legitimate interests in operating our business and communicating with prospective partners, investors and collaborators. We use it to secure and improve the site, also on the basis of legitimate interests. We send marketing communications and use non-essential cookies only where you have given consent, which you may withdraw at any time. We also use information where necessary to comply with legal obligations. Where we rely on legitimate interests, we balance them against your rights and interests.
+**Why we use your information and our legal bases.** We use your information to respond to your inquiries and explore potential partnerships, which we do on the basis of our legitimate interests in operating our business and communicating with prospective partners, investors and collaborators. We use it to secure and improve the site, also on the basis of legitimate interests. We also use information where necessary to comply with legal obligations. Where we rely on legitimate interests, we balance them against your rights and interests.
 
 **Sensitive information.** Please do not submit health or other special category information through this site. We do not intend to collect it.
 
@@ -79,8 +79,6 @@ This site is operated from the United States and is intended for U.S. visitors. 
 **Retention.** We keep personal information as described in the “Records Retention” section of this policy.
 
 **Complaints.** You may lodge a complaint with your local data protection authority, such as the UK Information Commissioner’s Office or the supervisory authority in your EU country. We would appreciate the chance to address your concerns first, so please contact us.
-
-**Cookies.** Where required by law, we place non-essential cookies only after obtaining your consent through our cookie banner.
 
 ## Changes to This Policy
 
