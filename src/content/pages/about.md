@@ -37,7 +37,7 @@ Vascarta is a clinical-stage pharmaceutical company built on three core assets f
 
 <div class="person">
 
-![Richard Prince, PhD](../images/2024/12/Screenshot-1.png)
+![Richard Prince, PhD](../images/2026/12/richard-prince.jpg)
 
 <div class="person__body">
 
