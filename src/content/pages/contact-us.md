@@ -19,7 +19,7 @@ We welcome inquiries related to partnerships, scientific collaboration, media, a
 ## For Partnering
 
 **Dr. Richard Prince**<br>
-Chairman, CEO & President
+Co-Founder, Chairman, CEO & President
 
 [rprince@vascarta.com](mailto:rprince@vascarta.com)
 

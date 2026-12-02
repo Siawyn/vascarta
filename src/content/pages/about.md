@@ -43,7 +43,7 @@ Vascarta is a clinical-stage pharmaceutical company built on three core assets f
 
 ### Richard Prince, PhD
 
-<p class="person__role">Chairman, CEO & President</p>
+<p class="person__role">Co-Founder, Chairman, CEO & President</p>
 
 Dr. Richard Prince's successful 40-year career in life science includes multivariate management & executive roles, spanning startups to commercial companies, small molecule and large molecule programs, as well as being on both the service and product sectors of the healthcare industry. During his career, he has worked at Gibraltar Laboratories, Mayne Pharma (now part of Pfizer), and Prolong Pharmaceuticals.
 
@@ -58,7 +58,7 @@ Dr. Richard Prince's successful 40-year career in life science includes multivar
 
 ### Joel Friedman, MD, PhD
 
-<p class="person__role">Chief Scientific Officer</p>
+<p class="person__role">Co-Founder & Chief Scientific Officer</p>
 
 Dr. Joel M. Friedman is a research scientist and professor at the Albert Einstein College of Medicine. Dr. Friedman has broad biomedical expertise in areas such as hemoglobinopathies, transfusion medicine, inflammation, and transdermal drug delivery.
 
@@ -73,7 +73,7 @@ Dr. Joel M. Friedman is a research scientist and professor at the Albert Einstei
 
 ### Travis Gering, JD
 
-<p class="person__role">Executive Vice President</p>
+<p class="person__role">Co-Founder & Executive Vice President, Corporate Development</p>
 
 Travis L. Gering is an international corporate and securities lawyer with over 30 years of experience. Travis has advised institutional clients worldwide. He has served as legal counsel in respect of a broad range of corporate, regulatory and business matters.
 
@@ -89,7 +89,7 @@ Travis L. Gering is an international corporate and securities lawyer with over 3
 
 ### Batel Abikzer
 
-<p class="person__role">Chief Development Officer</p>
+<p class="person__role">Co-Founder, Chief Development Officer</p>
 
 </div>
 </div>
@@ -190,6 +190,7 @@ Julia Xu is an adult hematologist and an Assistant Professor of Medicine at the 
 
 -   **Song Biotechnologies, Maryland, USA**
     -   Areas of collaboration: Sickle cell vaso-occlusive crisis, chronic endothelial dysfunction.
+    -   Bjorn Song, PhD, is a co-founder of Vascarta.
 
 -   **US Food and Drug Administration**
     -   3-year Research Collaboration Agreement (RCA).
