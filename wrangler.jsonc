@@ -5,11 +5,16 @@
   // file matches (the contact form endpoint, and 404s).
   "main": "worker/index.ts",
   "assets": { "directory": "./dist", "binding": "ASSETS" },
+  // Live domains. www is redirected to the bare domain by a Cloudflare Redirect Rule.
+  // Every deploy is production from here on: never build with PUBLIC_NOINDEX.
+  "routes": [
+    { "pattern": "vascarta.com", "custom_domain": true },
+    { "pattern": "www.vascarta.com", "custom_domain": true }
+  ],
   "vars": {
-    // Test recipient for now; switch to rprince@vascarta.com once approved.
-    "CONTACT_TO": "rich@helloig.com",
-    // Must be a verified Postmark sender (a Sender Signature, or any address @vascarta.com once the domain is verified).
-    "CONTACT_FROM": "Vascarta Website <rich@helloig.com>"
+    "CONTACT_TO": "rprince@vascarta.com",
+    // Must be a verified Postmark sender (vascarta.com is a verified Postmark domain).
+    "CONTACT_FROM": "Vascarta Website <website@vascarta.com>"
   }
   // Secrets (never in this file): npx wrangler secret put POSTMARK_TOKEN / TURNSTILE_SECRET
 }
