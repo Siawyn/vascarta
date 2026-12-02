@@ -249,7 +249,7 @@ Focus: Transfusion medicine – RBC stabilization, blood storage, traumatic brai
 
 ### David Hymson – Communications
 
-40 Years in healthcare pharmacy, marketing, and advertising at leading companies including Procter & Gamble Healthcare, Saatchi & Saatchi Healthcare, and Grey Healthcare Group.
+40 years in healthcare pharmacy, marketing, and advertising at leading companies including Procter & Gamble Healthcare, Saatchi & Saatchi Healthcare, and Grey Healthcare Group.
 
 </div>
 </div>
@@ -275,7 +275,7 @@ Focus: Transfusion medicine – RBC stabilization, blood storage, traumatic brai
 
 ### Paul Sklar – Commercial
 
-40 Years at GSK Consumer Healthcare in Innovation, Rx-to-OTC Switch, BD, External Innovation, Brand Management.
+40 years at GSK Consumer Healthcare in Innovation, Rx-to-OTC Switch, BD, External Innovation, Brand Management.
 
 </div>
 </div>
@@ -288,7 +288,7 @@ Focus: Transfusion medicine – RBC stabilization, blood storage, traumatic brai
 
 ### Charles Stark, Pharm.D. – Regulatory and Clinical
 
-35 Years in drug development. Worked at The Lundquist Institute at Harbor-UCLA and USC; Director roles at Pfizer, Dendreon, Bavarian Nordic, EVP at Emmaus Medical. Achieved FDA approval for Endari for Sickle Cell Disease.
+35 years in drug development. Worked at The Lundquist Institute at Harbor-UCLA and USC; Director roles at Pfizer, Dendreon, Bavarian Nordic, EVP at Emmaus Medical. Achieved FDA approval for Endari for Sickle Cell Disease.
 
 </div>
 </div>
