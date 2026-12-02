@@ -42,10 +42,13 @@ async function handleContact(request: Request, env: Env): Promise<Response> {
 	} catch {
 		return reply(false, 'Sorry, we couldn’t read that submission. Please try again.', 400);
 	}
-	const field = (key: keyof typeof LIMITS | 'topic' | 'website' | 'cf-turnstile-response') => String(form.get(key) ?? '').trim();
+	const field = (key: keyof typeof LIMITS | 'topic' | 'hp_ref' | 'cf-turnstile-response') => String(form.get(key) ?? '').trim();
 
 	// Honeypot: real visitors never see this field. Pretend success so bots don't retry.
-	if (field('website')) return reply(true, 'Thank you.', 200);
+	if (field('hp_ref')) {
+		console.warn('Honeypot filled; submission dropped.');
+		return reply(true, 'Thank you.', 200);
+	}
 
 	const data = {
 		name: field('name'),
@@ -155,6 +158,7 @@ ${details
 		}),
 	});
 	if (!res.ok) console.error('Postmark error', res.status, await res.text());
+	else console.log('Postmark accepted', ((await res.json()) as { MessageID?: string }).MessageID);
 	return res.ok;
 }
 

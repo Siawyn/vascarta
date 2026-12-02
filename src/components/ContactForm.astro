@@ -47,9 +47,10 @@ const topics = ['Partnering', 'Scientific collaboration', 'Media', 'Corporate de
 			<input type="checkbox" name="agree" value="yes" required />
 			<span>I agree to the <a href="/terms-of-use/" target="_blank" rel="noopener">Terms of Use</a> and <a href="/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>. *</span>
 		</label>
-		<!-- Honeypot: hidden from people, filled in by bots -->
+		<!-- Honeypot: hidden from people, filled in by bots. Its name and label are deliberately
+		     ones browser autofill doesn't recognise ("website" got autofilled and dropped real messages). -->
 		<label class="contact-form__trap" aria-hidden="true">
-			Website <input name="website" tabindex="-1" autocomplete="off" />
+			Leave this empty <input name="hp_ref" tabindex="-1" autocomplete="off" />
 		</label>
 		<div class="cf-turnstile" data-sitekey={TURNSTILE_SITE_KEY}></div>
 		<p class="contact-form__status" role="status" aria-live="polite" hidden></p>
