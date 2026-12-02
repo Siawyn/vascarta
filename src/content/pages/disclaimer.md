@@ -16,13 +16,15 @@ VAS-101 and the Vasporta® technology are investigational. They have not been ap
 
 ## Forward-Looking Statements and Risks
 
-This site contains forward-looking statements, including statements about development timelines, partnering, financing and intellectual property. These involve risks and uncertainties, and actual results may differ materially. Vascarta will need substantial additional financing, which may not be available on acceptable terms or at all. Patent applications may not result in issued patents, issued patents may be challenged, and rights under licenses depend on continued compliance with their terms. Vascarta undertakes no obligation to update these statements except as required by law.
-
-This website contains forward-looking statements. Forward-looking statements are based on assumptions about the future, involve risks and uncertainties, and are not guarantees.
+This site contains forward-looking statements, including statements about development timelines, partnering, financing and intellectual property. These involve risks and uncertainties, and actual results may differ materially. Vascarta will need substantial additional financing, which may not be available on acceptable terms or at all. Patent applications may not result in issued patents, issued patents may be challenged, and rights under licenses depend on continued compliance with their terms. Vascarta undertakes no obligation to update these statements except as required by law. Forward-looking statements are based on assumptions about the future, involve risks and uncertainties, and are not guarantees.
 
 In this website, forward-looking statements can be identified by words such as “believe,” “expect,” “intend,” “anticipate,” “contemplate,” “plan,” “estimate,” “project,” “forecast,” “envision,” “should,” “could,” “would,” “will,” “confident,” “may,” “can,” “potential,” “possible,” “proposed,” “in process,” “construct,” “develop,” “opportunity,” “preliminary,” “initiative,” “target,” “outlook,” “optimistic,” “poised,” “positioned,” “maintain,” “continue,” “progress,” “advance,” “goal,” “aim,” “commit,” or similar expressions, or when we discuss our guidance, priorities, strategies, goals, vision, mission, projections, intentions or expectations.
 
 Future results may differ materially from those expressed or implied in any forward-looking statement. These forward-looking statements represent our estimates and assumptions only as of the date of publication of this website.  We assume no obligation to update or revise any forward-looking statement as a result of new information, future events or otherwise.
+
+## Site Use
+
+Site content is general information, may not be current, and is not medical advice. Using this site creates no doctor-patient relationship. In an emergency, call 911. Vascarta is not responsible for linked third-party sites.
 
 ## No Endorsement
 
