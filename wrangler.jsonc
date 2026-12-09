@@ -15,6 +15,18 @@
     "CONTACT_TO": "rprince@vascarta.com",
     // Must be a verified Postmark sender (vascarta.com is a verified Postmark domain).
     "CONTACT_FROM": "Vascarta Website <website@vascarta.com>"
-  }
+  },
   // Secrets (never in this file): npx wrangler secret put POSTMARK_TOKEN / TURNSTILE_SECRET
+
+  "env": {
+    // Review copy for the client: a separate Worker (vascarta-preview) on workers.dev,
+    // never on the live domains. Deploy only with `node scripts/deploy-preview.mjs`,
+    // which builds a noindex copy into dist-preview/ so dist/ stays production-clean.
+    // No vars or secrets here, so the contact form deliberately can't send from it.
+    "preview": {
+      "assets": { "directory": "./dist-preview", "binding": "ASSETS" },
+      "routes": [],
+      "workers_dev": true
+    }
+  }
 }
