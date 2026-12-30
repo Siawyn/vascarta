@@ -13,6 +13,7 @@ wpSlug: "media"
 
 | Title | Focus | Type | Year |
 | --- | --- | --- | --- |
+| [The Visionaries Advancing Biopharmaceutical Innovation & Drug Development](https://ideallysquareglobal.com/magazines/richard-prince) | Leadership | Published Article | 2026 |
 | [Vascarta Outlines VAS-101’s (Vasceptor®) Potential as a Non-Opioid Advance in Pain Medicine Across Sickle Cell Disease, Osteoarthritis, and Cancer](https://www.prnewswire.com/news-releases/vascarta-outlines-vas-101s-vasceptor-potential-as-a-non-opioid-advance-in-pain-medicine-across-sickle-cell-disease-osteoarthritis-and-cancer-302858963.html) | Analgesia | Press Release | 2026 |
 | [Vascarta Outlines Proposed Mechanistic Link Between VAS-101’s (Vasceptor®) Vascular and Red Blood Cell Effects in Sickle Cell Disease](https://www.prnewswire.com/news-releases/vascarta-outlines-proposed-mechanistic-link-between-vas-101s-vasceptor-vascular-and-red-blood-cell-effects-in-sickle-cell-disease-302856724.html) | Sickle Cell Disease | Press Release | 2026 |
 | [Vascarta Announces NIH Phase I clinical study of VAS-101 in sickle cell disease begins](https://www.prnewswire.com/news-releases/vascarta-announces-nih-phase-i-clinical-study-of-vas-101-in-sickle-cell-disease-begins-302855587.html) | Sickle Cell Disease | Press Release | 2026 |
