@@ -23,6 +23,9 @@ interface Props {
 
 const { title, description, heading, noindex = false } = Astro.props;
 const docTitle = title?.trim() || (heading ? `${heading} | Vascarta` : 'Vascarta');
+// Link previews (texts, email, social). Without these, apps pick an image off the page.
+const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
+const socialImage = new URL('/social-card.jpg', Astro.site).href;
 const bandArt = await getImage({ src: molecule, format: 'webp', width: 880 });
 
 // The menu section labels the title band (skipped when the title already contains
@@ -42,6 +45,17 @@ const artVariant = { About: 'a', Science: 'b', Partnering: 'c', News: 'd', Compa
 		<meta name="generator" content={Astro.generator} />
 		<title>{docTitle}</title>
 		{description && <meta name="description" content={description} />}
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="Vascarta" />
+		<meta property="og:title" content={docTitle} />
+		{description && <meta property="og:description" content={description} />}
+		<meta property="og:url" content={pageUrl} />
+		<meta property="og:image" content={socialImage} />
+		<meta property="og:image:type" content="image/jpeg" />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta property="og:image:alt" content="Vascarta logo with red blood cells" />
+		<meta name="twitter:card" content="summary_large_image" />
 		{(noindex || import.meta.env.PUBLIC_NOINDEX === "true") && <meta name="robots" content="noindex" />}
 		<!-- Norton Safe Web site ownership (added 2026-12-02 to dispute the old site's flag) -->
 		<meta name="norton-safeweb-site-verification" content="WJ3MYF2Y7YU59MO511H6V39BLI1HCCFM1QBJOMS4GK9ZQVCJ51H935KG8O-VEKKTDBURVTUPY2N7POFP47K-YALYNDI4G7G5Y0WZ6IIV6HL6E36LD3HTBN8AQH9KU0RH" />
